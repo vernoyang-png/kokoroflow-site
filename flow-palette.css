@@ -1,49 +1,46 @@
 /*
   KokoroFlow Flow Palette
-  Visual-only override: preserves the existing document structure, grid,
+  Visual-only override (Light Aurora colors): preserves the existing document structure, grid,
   spacing, dimensions, breakpoints, and tool behavior.
 */
 :root {
-  --bg: #fbfaf4 !important;
-  --surface: #ffffff !important;
-  --surface-2: #e7f5ee !important;
-  --text: #15332e !important;
-  --muted: #667d76 !important;
-  --line: #d8e6de !important;
-  --accent: #1d705f !important;
-  --accent-2: #e66f55 !important;
-  --accent-soft: #dff2e8 !important;
-  --shadow: 0 18px 48px rgba(24, 74, 62, .11) !important;
+  --bg: #f7f7ff !important;
+  --surface: rgba(255,255,255,.78) !important;
+  --surface-2: #efedff !important;
+  --text: #1d1b3a !important;
+  --muted: #4a4866 !important;
+  --line: rgba(92,84,180,.2) !important;
+  --accent: #4f46c8 !important;
+  --accent-2: #a8326b !important;
+  --accent-soft: #efedff !important;
+  --shadow: 0 1px 2px rgba(60,52,140,.06), 0 12px 32px rgba(80,70,170,.10) !important;
 
-  --flow-paper: #fbfaf4;
+  --flow-paper: #f7f7ff;
   --flow-white: #ffffff;
-  --flow-ink: #15332e;
-  --flow-muted: #667d76;
-  --flow-green: #1d705f;
-  --flow-mint: #cbeadd;
-  --flow-mint-soft: #edf8f2;
-  --flow-coral: #e66f55;
-  --flow-coral-soft: #ffe0d7;
-  --flow-blue: #4b728e;
-  --flow-blue-soft: #deedf5;
-  --flow-gold-soft: #f6e1ad;
-  --flow-line: #d8e6de;
-  --flow-shadow: 0 18px 48px rgba(24, 74, 62, .11);
+  --flow-ink: #1d1b3a;
+  --flow-muted: #4a4866;
+  --flow-green: #4f46c8;
+  --flow-mint: #d9d1ff;
+  --flow-mint-soft: #efedff;
+  --flow-coral: #a8326b;
+  --flow-coral-soft: #ffe1f0;
+  --flow-blue: #0d6b7c;
+  --flow-blue-soft: #dcefff;
+  --flow-gold-soft: #ffe7d1;
+  --flow-line: rgba(92,84,180,.2);
+  --flow-shadow: 0 1px 2px rgba(60,52,140,.06), 0 12px 32px rgba(80,70,170,.10);
 }
 
 body {
   color: var(--flow-ink) !important;
-  background:
-    radial-gradient(circle at 3% 12%, rgba(203,234,221,.55), transparent 25rem),
-    radial-gradient(circle at 97% 38%, rgba(255,224,215,.48), transparent 28rem),
-    var(--flow-paper) !important;
+  background: transparent !important; /* aurora layer comes from aurora.css */
 }
 
 .site-header {
-  border-color: rgba(216,230,222,.9) !important;
-  background: rgba(251,250,244,.91) !important;
+  border-color: rgba(255,255,255,.8) !important;
+  background: rgba(255,255,255,.62) !important;
   backdrop-filter: blur(15px) saturate(120%);
-  box-shadow: 0 8px 30px rgba(24,74,62,.04);
+  box-shadow: 0 1px 0 rgba(92,84,180,.2);
 }
 
 .nav-links a { color: var(--flow-muted) !important; }
@@ -72,8 +69,8 @@ h1, h2, h3, h4 { color: var(--flow-ink) !important; }
   inset: -26px -34px;
   border-radius: 38% 62% 52% 48% / 50% 42% 58% 50%;
   background:
-    radial-gradient(circle at 12% 22%, rgba(203,234,221,.68), transparent 46%),
-    radial-gradient(circle at 88% 82%, rgba(255,224,215,.46), transparent 38%);
+    radial-gradient(circle at 12% 22%, rgba(217,206,255,.62), transparent 46%),
+    radial-gradient(circle at 88% 82%, rgba(255,214,238,.55), transparent 40%);
   pointer-events: none;
 }
 
@@ -86,17 +83,17 @@ h1, h2, h3, h4 { color: var(--flow-ink) !important; }
   isolation: isolate;
   overflow: hidden;
   border-color: var(--flow-line) !important;
-  background: linear-gradient(145deg, rgba(255,255,255,.98), rgba(237,248,242,.82)) !important;
+  background: linear-gradient(145deg, rgba(255,255,255,.9), rgba(239,237,255,.78)) !important;
   box-shadow: var(--flow-shadow) !important;
 }
 .option-card:nth-child(even),
 .tool-card:nth-child(3n+2),
 .card:nth-child(even) {
-  background: linear-gradient(145deg, rgba(255,255,255,.98), rgba(255,224,215,.48)) !important;
+  background: linear-gradient(145deg, rgba(255,255,255,.9), rgba(255,225,240,.7)) !important;
 }
 .tool-card:nth-child(3n),
 .card:nth-child(3n) {
-  background: linear-gradient(145deg, rgba(255,255,255,.98), rgba(222,237,245,.62)) !important;
+  background: linear-gradient(145deg, rgba(255,255,255,.9), rgba(220,239,255,.72)) !important;
 }
 .option-card::after,
 .tool-card::after,
@@ -110,17 +107,17 @@ h1, h2, h3, h4 { color: var(--flow-ink) !important; }
   right: -55px;
   bottom: -58px;
   border-radius: 48% 52% 38% 62% / 58% 45% 55% 42%;
-  background: rgba(203,234,221,.72);
+  background: rgba(217,206,255,.7);
   pointer-events: none;
 }
 .option-card:nth-child(even)::after,
 .tool-card:nth-child(3n+2)::after,
-.card:nth-child(even)::after { background: rgba(255,224,215,.82); }
+.card:nth-child(even)::after { background: rgba(255,214,238,.8); }
 .tool-card:nth-child(3n)::after,
-.card:nth-child(3n)::after { background: rgba(222,237,245,.86); }
+.card:nth-child(3n)::after { background: rgba(196,228,255,.85); }
 .option-card:hover,
 .tool-card:hover,
-.card:hover { border-color: rgba(29,112,95,.38) !important; box-shadow: 0 22px 58px rgba(24,74,62,.15) !important; }
+.card:hover { border-color: #c9c2ff !important; box-shadow: 0 1px 2px rgba(60,52,140,.08), 0 18px 44px rgba(80,70,170,.16) !important; }
 .card-link,
 .tool-card a,
 .related-links a { color: var(--flow-green) !important; }
@@ -135,22 +132,22 @@ h1, h2, h3, h4 { color: var(--flow-ink) !important; }
 .result-card,
 details {
   border-color: var(--flow-line) !important;
-  background: rgba(255,255,255,.94) !important;
+  background: rgba(255,255,255,.8) !important;
   box-shadow: var(--flow-shadow) !important;
 }
 .info-card:nth-child(odd),
 .guide-block:nth-child(3n+1),
 .section:nth-of-type(odd) {
-  background: linear-gradient(145deg, #fff, var(--flow-mint-soft)) !important;
+  background: linear-gradient(145deg, rgba(255,255,255,.9), var(--flow-mint-soft)) !important;
 }
 .info-card:nth-child(even),
 .guide-block:nth-child(3n+2) {
-  background: linear-gradient(145deg, #fff, rgba(255,224,215,.48)) !important;
+  background: linear-gradient(145deg, rgba(255,255,255,.9), rgba(255,225,240,.62)) !important;
 }
 .example-box,
 .guide-block.example-box {
-  border-color: rgba(75,114,142,.22) !important;
-  background: linear-gradient(145deg, #fff, var(--flow-blue-soft)) !important;
+  border-color: rgba(13,107,124,.22) !important;
+  background: linear-gradient(145deg, rgba(255,255,255,.9), var(--flow-blue-soft)) !important;
 }
 .related-links a {
   border-color: var(--flow-line) !important;
@@ -166,27 +163,27 @@ details {
 }
 
 .dropzone {
-  border-color: rgba(29,112,95,.24) !important;
+  border-color: rgba(79,70,200,.3) !important;
   background:
-    linear-gradient(135deg, rgba(237,248,242,.95), rgba(255,255,255,.95) 56%, rgba(255,224,215,.45)) !important;
+    linear-gradient(135deg, rgba(239,237,255,.95), rgba(255,255,255,.95) 56%, rgba(255,225,240,.6)) !important;
 }
 input,
 select,
-textarea { border-color: var(--flow-line) !important; background-color: #fff !important; }
+textarea { border-color: #8f8ab8 !important; background-color: #fff !important; }
 input:focus,
 select:focus,
 textarea:focus {
-  outline-color: rgba(29,112,95,.2) !important;
+  outline-color: #cfc8ff !important;
   border-color: var(--flow-green) !important;
 }
 button,
 .button,
 .btn,
 input[type="submit"] {
-  border-color: var(--flow-green) !important;
+  border-color: transparent !important;
   color: #fff !important;
-  background: var(--flow-green) !important;
-  box-shadow: 0 10px 24px rgba(29,112,95,.18) !important;
+  background: linear-gradient(120deg, #4f46c8, #0d6b7c) !important;
+  box-shadow: 0 6px 18px rgba(79,70,200,.22) !important;
 }
 button.secondary,
 .secondary {
@@ -199,7 +196,7 @@ button.secondary,
 .site-footer {
   border-color: var(--flow-line) !important;
   color: var(--flow-muted) !important;
-  background: rgba(237,248,242,.58) !important;
+  background: rgba(255,255,255,.55) !important;
 }
 
 @media (max-width: 720px) {

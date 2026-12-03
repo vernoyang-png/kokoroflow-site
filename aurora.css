@@ -1,0 +1,360 @@
+/*
+  KokoroFlow — Light Aurora theme
+  Loaded LAST in every page <head>, so it re-skins the site without touching
+  any page text or structure. Remove the <link rel="stylesheet" href="/aurora.css">
+  line from a page to get its previous look back.
+
+  Rules:
+  - Background aurora is static (no looping motion, so no pause control needed).
+  - Text colors keep >= 4.5:1 contrast against every aurora color stop.
+  - Warning / danger boxes keep their own colors (not overridden here).
+  - Gradients use `in oklab` where supported, with a plain fallback.
+*/
+
+/* ---------- Gradient interpolation fallback ---------- */
+:root {
+  --in-oklab: ;
+}
+@supports (background: linear-gradient(in oklab, white, black)) {
+  :root {
+    --in-oklab: in oklab;
+  }
+}
+
+/* ---------- Aurora palette ---------- */
+:root {
+  color-scheme: light;
+
+  /* aurora light sources */
+  --au-base: #f7f7ff;
+  --au-mint: #bdf3df;
+  --au-sky: #c4e4ff;
+  --au-lilac: #ddd2ff;
+  --au-pink: #ffd6ee;
+  --au-peach: #ffe7d1;
+
+  /* text + accents (all >= 4.5:1 on white and on every aurora stop) */
+  --au-ink: #1d1b3a;
+  --au-muted: #4a4866;
+  --au-violet: #4f46c8;
+  --au-violet-deep: #3b33a8;
+  --au-teal: #0d6b7c;
+  --au-berry: #a8326b;
+
+  /* surfaces */
+  --au-glass: rgba(255, 255, 255, .74);
+  --au-glass-strong: rgba(255, 255, 255, .9);
+  --au-soft: #efedff;
+  --au-soft-2: #e8f7f4;
+  --au-line: rgba(92, 84, 180, .2);
+  --au-field-line: #8f8ab8; /* 3:1+ against white for form field edges */
+
+  --au-shadow:
+    0 1px 2px rgba(60, 52, 140, .06),
+    0 12px 32px rgba(80, 70, 170, .10);
+  --au-shadow-hover:
+    0 1px 2px rgba(60, 52, 140, .08),
+    0 18px 44px rgba(80, 70, 170, .16);
+
+  /* ---- map onto every token family the site already uses ---- */
+  /* kf-design.css */
+  --kf-paper: var(--au-base);
+  --kf-white: var(--au-glass);
+  --kf-surface-2: var(--au-soft);
+  --kf-ink: var(--au-ink);
+  --kf-muted: var(--au-muted);
+  --kf-green: var(--au-violet);
+  --kf-green-dark: var(--au-violet-deep);
+  --kf-mint: #d7d1ff;
+  --kf-mint-soft: var(--au-soft);
+  --kf-coral-text: var(--au-berry);
+  --kf-coral-soft: #ffe1f0;
+  --kf-blue: var(--au-teal);
+  --kf-blue-soft: #dcefff;
+  --kf-line: var(--au-line);
+  --kf-line-soft: rgba(92, 84, 180, .12);
+  --kf-shadow: var(--au-shadow);
+  --kf-shadow-hover: var(--au-shadow-hover);
+  --kf-focus: 3px solid var(--au-violet);
+
+  /* flow-palette.css */
+  --flow-paper: var(--au-base);
+  --flow-white: var(--au-glass);
+  --flow-muted: var(--au-muted);
+  --flow-mint: #d7d1ff;
+  --flow-mint-soft: var(--au-soft);
+  --flow-shadow: var(--au-shadow);
+
+  /* page-level tokens used inline on most pages */
+  --bg: var(--au-base);
+  --surface: var(--au-glass);
+  --surface-2: var(--au-soft);
+  --surface2: var(--au-soft);
+  --text: var(--au-ink);
+  --ink: var(--au-ink);
+  --muted: var(--au-muted);
+  --line: var(--au-line);
+  --accent: var(--au-violet);
+  --accent-2: var(--au-berry);
+  --accent2: var(--au-berry);
+  --accent-soft: var(--au-soft);
+  --soft: var(--au-soft);
+  --white: #fff;
+  --shadow: var(--au-shadow);
+}
+
+/* ---------- Page background: static light aurora ---------- */
+html {
+  background-color: var(--au-base);
+}
+html body {
+  background: transparent;
+  color: var(--au-ink);
+  accent-color: var(--au-violet);
+  scrollbar-color: #a9a3dc transparent;
+}
+html body::before {
+  content: "";
+  position: fixed;
+  inset: -10vmax;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(40vmax 28vmax at 12% 8%, var(--au-mint), transparent 70%),
+    radial-gradient(38vmax 30vmax at 88% 4%, var(--au-lilac), transparent 70%),
+    radial-gradient(34vmax 26vmax at 70% 46%, var(--au-pink), transparent 72%),
+    radial-gradient(36vmax 28vmax at 18% 62%, var(--au-sky), transparent 72%),
+    radial-gradient(32vmax 24vmax at 86% 92%, var(--au-peach), transparent 72%),
+    linear-gradient(160deg var(--in-oklab), #f9f8ff, #f3f6ff 50%, #fbf7ff);
+  filter: saturate(1.05);
+}
+/* soft vertical "curtain" streaks, like aurora light */
+html body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .45;
+  background:
+    repeating-linear-gradient(100deg,
+      transparent 0 9vw,
+      rgba(255, 255, 255, .55) 11vw,
+      transparent 14vw 22vw);
+  -webkit-mask-image: linear-gradient(to bottom, #000, transparent 60%);
+  mask-image: linear-gradient(to bottom, #000, transparent 60%);
+}
+
+::selection {
+  background: #d9d3ff;
+  color: var(--au-ink);
+}
+
+/* ---------- Header & footer ---------- */
+html body .site-header,
+html body > header:first-of-type {
+  background: rgba(255, 255, 255, .62);
+  border-bottom: 1px solid rgba(255, 255, 255, .8);
+  box-shadow: 0 1px 0 var(--au-line);
+  -webkit-backdrop-filter: blur(16px) saturate(1.3);
+  backdrop-filter: blur(16px) saturate(1.3);
+}
+.brand-logo,
+.brand img {
+  mix-blend-mode: multiply; /* blends the logo's white box into the aurora */
+}
+.nav-links a:hover,
+.nav-links a[aria-current="page"],
+.site-header nav a:hover,
+.site-header nav a[aria-current="page"] {
+  background: rgba(255, 255, 255, .85);
+  color: var(--au-violet-deep);
+}
+html body .site-footer,
+html body > footer {
+  background: rgba(255, 255, 255, .55);
+  border-top: 1px solid rgba(255, 255, 255, .8);
+  box-shadow: 0 -1px 0 var(--au-line);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+/* ---------- Headings ---------- */
+h1, h2, h3 {
+  color: var(--au-ink);
+}
+/* gradient headline: every stop is dark enough for 4.5:1 on the light background */
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+  @media (forced-colors: none) {
+    main h1,
+    .hero h1,
+    .page-hero h1 {
+      background-image: linear-gradient(100deg var(--in-oklab), #1d1b3a 10%, #3b33a8 55%, #0d5f6e 95%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+    }
+  }
+}
+/* !important here only to outrank older page-level `!important` color rules */
+html body .eyebrow,
+html body .kf-eyebrow {
+  color: var(--au-berry) !important;
+}
+html body :is(.lead, .option-card p, .zh-section > p, .zh-tool span, .zh-point p) {
+  color: var(--au-muted) !important;
+}
+
+/* ---------- Glass cards ---------- */
+.card,
+.panel,
+.article,
+.related,
+.guide-block,
+.link-card,
+.article-card,
+.calculator,
+.tool,
+.result,
+.block,
+.layout > section,
+.layout > aside {
+  border-color: rgba(255, 255, 255, .85);
+  box-shadow: var(--au-shadow);
+}
+.card,
+.panel,
+.guide-block,
+.link-card,
+.article-card,
+.calculator {
+  background: var(--au-glass);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  backdrop-filter: blur(14px) saturate(1.2);
+}
+a.card:hover,
+a.link-card:hover,
+.article-card:hover,
+.cards a:hover {
+  border-color: #c9c2ff;
+  box-shadow: var(--au-shadow-hover);
+}
+
+/* ---------- Pills, tags, chips ---------- */
+.tag,
+.badge,
+.chips li {
+  background: linear-gradient(120deg var(--in-oklab), #ece9ff, #e3f6f2);
+  color: var(--au-violet-deep);
+  border-color: rgba(92, 84, 180, .18);
+}
+.metric {
+  background: linear-gradient(140deg var(--in-oklab), #f1eeff, #e6f6f3);
+  border-color: rgba(92, 84, 180, .18);
+  color: var(--au-ink);
+}
+
+/* ---------- Links ---------- */
+.text-link,
+.source-links a,
+.go,
+.card-arrow {
+  color: var(--au-violet);
+}
+
+/* ---------- Buttons ---------- */
+/* primary buttons: white label passes 4.5:1 against both gradient stops */
+.btn:not(.btn-secondary, .btn-ghost, .ghost, .secondary),
+.kf-btn.primary,
+a.button:not(.secondary),
+.cta-link,
+.calculator button,
+button:not([class]),
+.button-row button:not(.secondary, .ghost, .btn-secondary, .btn-ghost),
+.actions button:not(.secondary, .ghost, .btn-secondary, .btn-ghost) {
+  background: linear-gradient(120deg var(--in-oklab), #4f46c8, #0d6b7c);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 6px 18px rgba(79, 70, 200, .22);
+  transition: box-shadow .2s, filter .2s;
+}
+.btn:not(.btn-secondary, .btn-ghost, .ghost, .secondary):hover,
+.kf-btn.primary:hover,
+a.button:not(.secondary):hover,
+.cta-link:hover,
+.calculator button:hover,
+button:not([class]):hover,
+.button-row button:not(.secondary, .ghost, .btn-secondary, .btn-ghost):hover,
+.actions button:not(.secondary, .ghost, .btn-secondary, .btn-ghost):hover {
+  filter: brightness(1.08);
+  box-shadow: 0 10px 26px rgba(79, 70, 200, .3);
+}
+.btn-secondary,
+.btn-ghost,
+.btn.ghost,
+button.secondary,
+a.button.secondary {
+  background: rgba(255, 255, 255, .8);
+  color: var(--au-violet-deep);
+  border: 1px solid #b9b2ec;
+}
+
+/* Amazon search buttons keep a clear, recognizable shape */
+.amazon-btn {
+  border-radius: 999px;
+}
+
+/* ---------- Form fields ---------- */
+input:not([type="checkbox"], [type="radio"], [type="range"], [type="color"], [type="file"]),
+select,
+textarea {
+  background-color: rgba(255, 255, 255, .92);
+  border-color: var(--au-field-line);
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--au-violet);
+  outline-color: #cfc8ff;
+}
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--au-violet);
+  outline-offset: 3px;
+}
+
+/* ---------- FAQ / details ---------- */
+.faq-list details,
+details {
+  background-color: rgba(255, 255, 255, .7);
+}
+
+/* ---------- Windows High Contrast / forced colors ---------- */
+@media (forced-colors: active) {
+  html body::before,
+  html body::after {
+    display: none;
+  }
+  .card,
+  .panel,
+  .guide-block,
+  .link-card,
+  .article-card,
+  .calculator {
+    border: 1px solid CanvasText;
+  }
+}
+
+/* ---------- Print: plain white paper ---------- */
+@media print {
+  html,
+  html body {
+    background: #fff;
+  }
+  html body::before,
+  html body::after {
+    display: none;
+  }
+}
