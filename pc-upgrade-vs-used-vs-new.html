@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Upgrade, Buy Used, or Buy New? PC Cost Calculator | KokoroFlow</title>
+  <meta name="description" content="Compare the upfront and monthly costs of upgrading your current PC, buying used or buying new. Include repairs, running costs and resale value.">
+  <link rel="canonical" href="https://www.kokoroflow.net/pc-upgrade-vs-used-vs-new.html">
+  <link rel="icon" href="kokoroflow-logo.jpg">
+  <link rel="stylesheet" href="computer-help.css">
+  <style>
+    .comparison {display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+    .comparison fieldset,.option {min-width:0;margin:0;border:1px solid var(--line);border-radius:14px;padding:16px}
+    .comparison legend {font-weight:750;padding:0 6px}
+    .controls {display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:16px}
+    .controls .field {margin:0}
+    .controls button {padding:9px 14px;border:1px solid var(--brand);border-radius:9px;background:var(--white);color:var(--brand);font:inherit;cursor:pointer}
+    .comparison .field:last-child {margin-bottom:0}
+    .comparison label {font-size:.91rem}
+    .option {background:var(--surface)}
+    .option[data-lowest] {border-color:var(--brand);background:var(--brand-soft)}
+    .monthly {display:block;font-weight:800;font-size:clamp(1.2rem,3vw,1.8rem);margin:4px 0 12px;overflow-wrap:anywhere}
+    .option dl {margin:0}
+    .option dt {color:var(--muted);font-size:.9rem}
+    .option dd {margin:0 0 8px;font-variant-numeric:tabular-nums;font-weight:650;overflow-wrap:anywhere}
+    .note {color:var(--muted)}
+    input[aria-invalid="true"] {outline:2px solid #a62d28;outline-offset:1px}
+    .decision {margin-top:18px}
+    @media(max-width:690px) {.comparison {grid-template-columns:1fr}}
+  </style>
+  <script src="pc-upgrade-vs-used-vs-new.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav"><a class="brand" href="/">KokoroFlow</a><nav aria-label="Main"><a href="7tools.html">Free tools</a><a href="guides.html">Guides</a></nav></div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Computer help</p>
+      <h1>Upgrade your PC, buy used, or buy new?</h1>
+      <p class="lead">Compare what you would pay today and what each option would cost per month of use. Free to use, with calculations in your browser.</p>
+    </section>
+
+    <section class="card decision" aria-labelledby="quotes-title">
+      <h2 id="quotes-title">Enter your quotes and estimates</h2>
+      <p>Use the same currency for all three options. Include parts, labor, tax and shipping in the upfront amount. Leave unknown optional costs blank to count them as zero.</p>
+      <form id="calculator" novalidate>
+        <div class="controls">
+          <div class="field"><label for="currency">Currency</label><select id="currency"><option>USD</option><option>TWD</option><option>EUR</option><option>GBP</option><option>CAD</option><option>AUD</option><option>JPY</option></select></div>
+          <button id="example" type="button">Load example estimates</button>
+          <button type="reset">Clear inputs</button>
+        </div>
+        <div class="comparison" id="quotes"></div>
+      </form>
+      <noscript><p>Enable JavaScript to use the calculator.</p></noscript>
+    </section>
+
+    <section class="card" aria-labelledby="results-title">
+      <h2 id="results-title">Cost comparison</h2>
+      <p id="summary" role="status">Enter an upfront amount and expected months for each option.</p>
+      <div class="comparison" id="results" hidden></div>
+      <p class="note decision">Check that each option meets your software, performance and reliability needs before using the ranking to decide.</p>
+    </section>
+
+    <section class="card" aria-labelledby="method-title">
+      <h2 id="method-title">How the comparison works</h2>
+      <p><strong>Cash needed now</strong> equals upfront cost minus proceeds from selling your current PC now. For an upgrade, you keep your current PC, so this credit only applies to the used and new options.</p>
+      <p><strong>Net ownership cost</strong> equals cash needed now plus expected repairs and monthly running costs over the expected months of use, minus estimated resale value at the end. Repairs are a single estimate for the whole period. Running costs are entered per month.</p>
+      <p><strong>Average monthly cost</strong> equals net ownership cost divided by expected months of use. Each total covers that option’s own lifespan. Enter the same number of months and estimate the resale values at that point if you want to compare one common period. Include a separate plan for any option that cannot last that long.</p>
+      <p><strong>Upgrade price to match replacement</strong> changes only the upfront upgrade quote. It holds your expected lifespan, repairs, running costs and resale estimates fixed.</p>
+      <p>Use the <a href="guide-ssd-upgrade.html">SSD upgrade guide</a> to investigate an upgrade or the <a href="repair-or-replace-laptop.html">laptop repair calculator</a> for a repair quote.</p>
+    </section>
+  </main>
+</body>
+</html>
