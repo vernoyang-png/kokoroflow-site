@@ -159,6 +159,16 @@ html body > header:first-of-type {
   -webkit-backdrop-filter: blur(16px) saturate(1.3);
   backdrop-filter: blur(16px) saturate(1.3);
 }
+/* default logo size for pages that don't size it themselves (zero specificity,
+   so any page-level .brand-logo rule still wins) */
+:where(img.brand-logo) {
+  display: block;
+  width: auto;
+  height: 40px;
+  max-width: 164px;
+  object-fit: contain;
+  border-radius: 6px;
+}
 .brand-logo,
 .brand img {
   mix-blend-mode: multiply; /* blends the logo's white box into the aurora */
