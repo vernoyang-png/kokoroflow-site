@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta name="robots" content="noindex, follow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shopify Merchant Center Suspended? What to Fix | KokoroFlow</title>
+<meta name="description" content="Diagnose a Google Merchant Center suspension on Shopify. Check merchant verification, policies and product data, then compare two independent Fiverr services.">
+<link rel="canonical" href="https://www.kokoroflow.net/Evaluation/shopify-google-merchant-center-suspension.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KokoroFlow">
+<meta property="og:title" content="Shopify Merchant Center suspended? Find what to fix">
+<meta property="og:description" content="Diagnose a Google Merchant Center suspension on Shopify. Check merchant verification, policies and product data, then compare two independent Fiverr services.">
+<meta property="og:url" content="https://www.kokoroflow.net/Evaluation/shopify-google-merchant-center-suspension.html">
+<meta property="og:image" content="https://www.kokoroflow.net/kokoroflow-logo.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="theme-color" content="#f7f7ff">
+<link rel="icon" type="image/jpeg" href="../kokoroflow-logo.jpg">
+<style>
+/* Light Aurora palette (matches aurora.css) */
+:root{color-scheme:light;--page:#f7f7ff;--white:rgba(255,255,255,.8);--ink:#1d1b3a;--muted:#4a4866;--line:rgba(92,84,180,.2);--green:#4f46c8;--green-dark:#3b33a8;--accent-text:#a8326b;--wash:#efedff;--field:#8f8ab8;--outside:clamp(18px,4vw,56px);font-family:"Segoe UI",system-ui,sans-serif}
+body.mail{--green:#0d6b7c;--green-dark:#0a5563;--wash:#e3f4f6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);line-height:1.62}
+a{color:var(--green-dark);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+button,textarea,input{font:inherit}
+button,a,input,textarea,summary{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:var(--outside)}
+.skip{position:absolute;top:5px;left:12px;z-index:20;padding:10px;background:#fff;transform:translateY(-150%)}
+.skip:focus{transform:none}
+/* site header & footer: same structure as the other Evaluation guides */
+.site-header{position:sticky;top:0;z-index:10}
+.nav{max-width:1240px;margin:0 auto;padding:14px var(--outside);display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:inline-flex;align-items:center;text-decoration:none}
+.brand-logo{width:auto;height:44px;max-width:164px;display:block;object-fit:contain;border-radius:6px}
+.nav-links{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.nav-links a{padding:8px 12px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.92rem;color:var(--muted)}
+.site-footer{margin-top:20px}
+.footer-inner{max-width:1240px;margin:0 auto;padding:28px var(--outside);display:flex;justify-content:space-between;gap:16px 20px;flex-wrap:wrap;color:var(--muted);font-size:.9rem}
+.footer-links a{text-decoration:none;font-weight:600;color:var(--green-dark)}
+.crumb{font-size:.83rem;color:var(--muted);margin:21px 0 16px}
+.crumb span{margin-inline:8px;color:var(--muted)}
+/* hero: light glass instead of the old dark block */
+.hero{background:rgba(255,255,255,.72);color:var(--ink);border:1px solid rgba(255,255,255,.85);box-shadow:0 1px 2px rgba(60,52,140,.06),0 12px 32px rgba(80,70,170,.10);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);border-radius:26px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(240px,1fr);gap:clamp(24px,4vw,58px);align-items:center;padding:clamp(24px,4.7vw,62px);overflow:hidden}
+.kicker{margin:0 0 13px;color:var(--accent-text);font-size:.78rem;font-weight:750;letter-spacing:.09em;text-transform:uppercase}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(2.35rem,5.1vw,4.4rem);letter-spacing:-.061em;line-height:1.02;margin-bottom:21px;max-width:12ch;text-wrap:balance}
+h2{font-size:clamp(1.62rem,3vw,2.4rem);letter-spacing:-.042em;line-height:1.12;margin-bottom:12px;text-wrap:balance}
+h3{letter-spacing:-.019em;font-size:1.11rem;line-height:1.31;margin-bottom:9px}
+.hero p.intro{color:var(--muted);max-width:51ch;font-size:clamp(1rem,1.8vw,1.16rem);margin-bottom:24px}
+.hero-actions a,.button{display:inline-flex;min-height:44px;align-items:center;justify-content:center;gap:8px;padding:9px 16px;border-radius:999px;border:1px solid transparent;font-weight:720;text-decoration:none}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+.hero .primary{background:linear-gradient(120deg,#4f46c8,#0d6b7c);color:#fff;box-shadow:0 6px 18px rgba(79,70,200,.22)}
+.hero .primary:hover{filter:brightness(1.08)}
+.hero .secondary{background:rgba(255,255,255,.8);border-color:#b9b2ec;color:#3b33a8}
+.hero .secondary:hover{background:#fff}
+.panel{border:1px solid rgba(92,84,180,.18);border-radius:18px;padding:clamp(16px,2.7vw,28px);background:linear-gradient(140deg,#f1eeff,#e6f6f3)}
+.panel h2{font-size:1rem;letter-spacing:0;color:var(--ink);margin-bottom:14px}
+.signal{font-size:clamp(1.14rem,2vw,1.5rem);line-height:1.23;color:var(--green-dark);font-weight:750;margin-bottom:4px}
+.panel-note{color:var(--muted);font-size:.82rem;margin-bottom:14px}
+.panel dl{margin:0}
+.panel dl div{display:grid;gap:2px;border-top:1px solid rgba(92,84,180,.2);padding:9px 0}
+.panel dl div:last-child{padding-bottom:0}
+.panel dt{font-weight:730;font-size:.81rem;color:var(--ink)}
+.panel dd{margin:0;font-size:.85rem;color:var(--muted)}
+.content-grid{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(24px,5vw,65px);padding-block:clamp(30px,5vw,62px)}
+.sidebar{align-self:start;position:sticky;top:96px;background:var(--white);padding:17px;border:1px solid var(--line);border-radius:14px}
+.sidebar h2{font-size:.8rem;letter-spacing:.055em;text-transform:uppercase;margin-bottom:8px}
+.sidebar ul{margin:0;padding:0;list-style:none}
+.sidebar a{display:block;padding:6px 0;font-size:.89rem}
+.article{min-width:0}
+main .article{border:0;box-shadow:none;background:none}
+.article section{margin-bottom:42px;scroll-margin-top:20px}
+.article section:last-child{margin-bottom:0}
+.lead,.triage p,.card p{color:var(--muted)}
+.lead{max-width:72ch}
+.triage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:19px}
+.triage div,.card,.checklist,.brief{background:var(--white);border:1px solid var(--line);border-radius:15px}
+.triage div{padding:15px}
+.triage p,.card p{margin-bottom:0;font-size:.94rem}
+.checklist{overflow:hidden}
+.checkbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 17px;background:var(--wash)}
+.checkbar div{display:grid;gap:4px}
+progress{width:100%;height:8px;accent-color:var(--green)}
+.checkbar output{font-size:.84rem;font-weight:700;color:var(--green-dark)}
+.subtle{background:white;color:var(--green-dark);border:1px solid var(--line);border-radius:8px;padding:5px 10px;min-height:40px;cursor:pointer}
+.subtle:hover{border-color:var(--green)}
+.subtle:disabled{opacity:.6;cursor:default}
+.checkline{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;align-items:start;padding:13px 17px;border-top:1px solid var(--line);cursor:pointer}
+.checkline:first-of-type{border-top:0}
+.checkline:hover,.checkline:has(input:checked){background:var(--wash)}
+.checkline input{width:18px;height:18px;margin:4px 0 0;accent-color:var(--green)}
+.checkline b,.checkline small{display:block}
+.checkline small{font-size:.87rem;color:var(--muted)}
+.disclosure{font-size:.86rem;color:var(--muted);padding:10px 12px;background:var(--wash);border-left:3px solid var(--green);border-radius:0 7px 7px 0}
+.shopcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.card{padding:17px;display:flex;flex-direction:column;align-items:flex-start}
+.card .vendor{font-weight:750;font-size:.76rem;letter-spacing:.05em;color:var(--green-dark);margin-bottom:6px}
+.card p{margin-bottom:16px}
+.card .button{margin-top:auto;background:linear-gradient(120deg,#4f46c8,#0d6b7c);color:#fff}
+.card .button:hover{filter:brightness(1.08)}
+.link-note{font-size:.77rem;color:var(--muted);margin-top:7px}
+.brief{padding:15px;margin-top:14px}
+.brief label{display:block;font-weight:720;margin-bottom:8px}
+textarea{display:block;width:100%;resize:vertical;min-height:140px;border:1px solid var(--field);border-radius:8px;padding:9px;background:#fff;color:var(--ink);font-size:.9rem}
+.brief-actions{margin-top:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.status{font-size:.85rem;color:var(--muted)}
+details{background:var(--white);border:1px solid var(--line);border-radius:11px;padding:10px 13px;margin-bottom:8px}
+summary{font-weight:720;cursor:pointer;padding:4px 0}
+details p{margin:7px 0 4px;color:var(--muted)}
+.sources{padding-left:20px}
+.sources li{margin-block:5px}
+.related{display:inline-block;font-weight:720}
+@media(max-width:850px){.content-grid{display:block}.sidebar{position:static;margin-bottom:27px}.sidebar ul{display:flex;gap:0 20px;flex-wrap:wrap}}
+@media(max-width:665px){.hero{grid-template-columns:1fr;border-radius:20px}.hero h1{max-width:15ch}.triage,.shopcards{grid-template-columns:1fr}.panel dl div{grid-template-columns:minmax(95px,1fr) minmax(0,2fr)}}
+@media(max-width:600px){.nav{flex-direction:column;align-items:flex-start;gap:8px}.nav-links{justify-content:flex-start}}
+@media(max-width:410px){.hero-actions a{width:100%}.panel dl div{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.site-header,.crumb,.hero-actions,.sidebar,.checkbar button,.brief-actions,.site-footer{display:none}.hero{color:#111;background:white;border:1px solid #aaa;display:block;padding:16px}.hero p,.hero p.intro{color:#111}.panel{display:none}.content-grid{display:block}.article section{margin-bottom:22px}.triage div,.card,.checkline{break-inside:avoid}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Shopify Merchant Center suspended? Find what to fix", "description": "Diagnose a Google Merchant Center suspension on Shopify. Check merchant verification, policies and product data, then compare two independent Fiverr services.", "author": {"@type": "Organization", "name": "KokoroFlow", "url": "https://www.kokoroflow.net/"}, "publisher": {"@type": "Organization", "name": "KokoroFlow", "logo": {"@type": "ImageObject", "url": "https://www.kokoroflow.net/kokoroflow-logo.jpg"}}, "datePublished": "2026-12-06", "dateModified": "2026-12-06", "inLanguage": "en-US", "mainEntityOfPage": "https://www.kokoroflow.net/Evaluation/shopify-google-merchant-center-suspension.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kokoroflow.net/"}, {"@type": "ListItem", "position": 2, "name": "Buying Guides", "item": "https://www.kokoroflow.net/Evaluation/index.html"}, {"@type": "ListItem", "position": 3, "name": "Merchant Center suspension", "item": "https://www.kokoroflow.net/Evaluation/shopify-google-merchant-center-suspension.html"}]}]}</script>
+<meta name="google-adsense-account" content="ca-pub-7127191372584167">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7127191372584167" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="../aurora.css">
+</head>
+<body class="merchant">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><nav class="nav" aria-label="Primary"><a class="brand" href="https://www.kokoroflow.net/"><img class="brand-logo" src="../kokoroflow-logo.jpg" alt="KokoroFlow" width="1024" height="559"></a><div class="nav-links"><a href="https://www.kokoroflow.net/7tools.html">All Tools</a><a href="https://www.kokoroflow.net/Evaluation/index.html">Buying Guides</a></div></nav></header>
+<main class="wrap" id="main">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="https://www.kokoroflow.net/Evaluation/index.html">Buying Guides</a><span aria-hidden="true">/</span><span aria-current="page">Merchant Center suspension</span></nav>
+  <header class="hero">
+    <div>
+      <p class="kicker">Shopify &amp; Google Shopping</p>
+      <h1>Shopify Merchant Center suspended? Find what to fix</h1>
+      <p class="intro">If Google flags your Shopify store for misrepresentation, start with the exact issue in Merchant Center. Use this checklist to review your storefront and product data before you request a review or hire help.</p>
+      <div class="hero-actions">
+        <a class="primary" href="#checklist">Open checklist</a>
+        <a class="secondary" href="#services">Compare Fiverr services</a>
+      </div>
+    </div>
+    <aside class="panel" aria-labelledby="panel-title">
+      <h2 id="panel-title">Read the issue first</h2>
+      <p class="signal">Misrepresentation</p>
+      <p class="panel-note">Example account issue in Google Merchant Center</p>
+      <dl>
+        <div><dt>Account issue</dt><dd>Check verification and store policies</dd></div>
+        <div><dt>Product issue</dt><dd>Check the affected offers and landing pages</dd></div>
+        <div><dt>Review</dt><dd>Confirm fixes before submitting</dd></div>
+      </dl>
+    </aside>
+  </header>
+  <div class="content-grid">
+    <nav class="sidebar" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#start">Where to start</a></li>
+        <li><a href="#checklist">Checklist</a></li>
+        <li><a href="#services">Compare Fiverr services</a></li>
+        <li><a href="#faq">Common questions</a></li>
+        <li><a href="#sources">Official sources</a></li>
+      </ul>
+    </nav>
+    <article class="article" aria-label="Merchant Center suspension guide">
+      <section id="start">
+        <h2>Find where the issue starts</h2>
+        <div class="triage">
+          <div><h3>Account suspension</h3><p>Open Merchant Center and read the policy or setup notice. Check which destinations are affected and whether merchant verification is pending.</p></div>
+          <div><h3>Product disapproval</h3><p>Open an affected item and read its specific reason. A mismatch on a single product can require a different fix from an account-level issue.</p></div>
+          <div><h3>Store and feed mismatch</h3><p>Open a flagged product page as a shopper. Compare its price, currency and availability with the submitted product data.</p></div>
+        </div>
+      </section>
+      <section id="checklist">
+        <h2>Pre-review checklist</h2>
+        <p class="lead">Mark the checks you’ve completed. Completion tracks your progress through this guide.</p>
+        <div class="checklist" data-guide="shopify-google-merchant-center-suspension">
+          <div class="checkbar" hidden>
+            <div><output aria-live="polite">0 of 6 checked</output><progress aria-label="Checklist progress" value="0" max="6"></progress></div>
+            <button class="subtle" type="button" disabled>Reset</button>
+          </div>
+          <label class="checkline"><input type="checkbox" value="1"><span><b>Capture the exact issue</b><small>Record the notice, affected country or destination, and any instructions in Merchant Center.</small></span></label>
+          <label class="checkline"><input type="checkbox" value="2"><span><b>Complete requested merchant verification</b><small>Check for pending verification. Submit any requested identity or business documents through Google’s own process.</small></span></label>
+          <label class="checkline"><input type="checkbox" value="3"><span><b>Check business information</b><small>Compare your store’s visible contact and business details with your Merchant Center settings.</small></span></label>
+          <label class="checkline"><input type="checkbox" value="4"><span><b>Review shipping and returns</b><small>Make sure shoppers can find working policy pages and that the terms shown agree with your checkout and Merchant Center settings.</small></span></label>
+          <label class="checkline"><input type="checkbox" value="5"><span><b>Test flagged offers</b><small>Check the variant, currency, price and stock status on the landing page. Confirm any corrections are reflected in Merchant Center.</small></span></label>
+          <label class="checkline"><input type="checkbox" value="6"><span><b>Use the appropriate review option</b><small>After fixing the issues, request a review when available. Use Google’s disagreement option if you believe the finding is in error.</small></span></label>
+        </div>
+      </section>
+      <section id="services">
+        <h2>Compare Merchant Center help on Fiverr</h2>
+        <p class="lead">The two listings publicly describe suspension or misrepresentation work. Compare them by scope, written deliverables and the seller’s quote for your store. Check current pricing and package scope on Fiverr before ordering.</p>
+        <p class="lead">KokoroFlow has not ordered from these sellers. Each summary below describes the seller’s public Fiverr listing as checked on December 6, 2026. It is not a review of their work.</p>
+        <p class="disclosure" data-affiliate-disclosure hidden><strong>Sponsored links.</strong> KokoroFlow may earn a commission from Fiverr if you buy through a button marked “Sponsored link.” The price you pay is the same.</p>
+        <div class="shopcards">
+          <!-- After Fiverr Affiliates approval: put your affiliate deep link for each listing in data-affiliate-url, then remove the noindex meta tag and add this page to sitemap.xml. The disclosure and "Sponsored link" labels appear automatically. -->
+          <article class="card">
+            <p class="vendor">DigitalHub92</p>
+            <h3>Suspension and misrepresentation support</h3>
+            <p>Ask whether the package includes a written audit of your Shopify store, product data and business information, and who implements the fixes.</p>
+            <a class="button" href="https://www.fiverr.com/digitalhub92/fix-google-merchant-center-suspension-and-misrepresentation" data-affiliate-url="" id="merchant-digitalhub92" target="_blank" rel="noopener" aria-label="View DigitalHub92 on Fiverr (opens in a new tab)">View on Fiverr <span aria-hidden="true">↗</span></a>
+            <small class="link-note" hidden>Sponsored link</small>
+          </article>
+          <article class="card">
+            <p class="vendor">Data Cloud</p>
+            <h3>Store audit and corrective work</h3>
+            <p>Ask which storefront and product-data checks are included, and whether the written handoff covers the changes to verify before review.</p>
+            <a class="button" href="https://www.fiverr.com/data_cloud10/fix-google-merchant-center-suspension-58db" data-affiliate-url="" id="merchant-data-cloud" target="_blank" rel="noopener" aria-label="View Data Cloud on Fiverr (opens in a new tab)">View on Fiverr <span aria-hidden="true">↗</span></a>
+            <small class="link-note" hidden>Sponsored link</small>
+          </article>
+        </div>
+        <div class="brief">
+          <label for="brief">Message template for requesting a quote</label>
+          <textarea id="brief" readonly rows="5">Hello, I run a Shopify store at [store URL]. Merchant Center shows [exact issue] for [country or shopping destination]. My current review status is [status]. Please quote for a written audit of business verification, shipping and returns, and affected product data. Let me know which fixes you would implement, what I would handle, and what the final handoff includes.</textarea>
+          <div class="brief-actions">
+            <button class="subtle" type="button" data-copy hidden>Copy message</button>
+            <span class="status" data-copy-status role="status"></span>
+          </div>
+        </div>
+      </section>
+      <section id="faq">
+        <h2>Common questions</h2>
+        <details><summary>Who decides whether my account is reinstated?</summary><p>Google decides the outcome of the review. A freelancer can investigate the issue, propose fixes and clarify the evidence you may need.</p></details>
+        <details><summary>Can my Shopify store still take orders?</summary><p>A Merchant Center issue can limit how your products appear on Google. Check Shopify and your checkout separately to confirm whether customers can still place orders.</p></details>
+        <details><summary>What is worth paying for?</summary><p>Ask for the specific affected settings or pages, the proposed fix for each finding, and a record of what was changed. If the package includes implementation, agree on the scope in writing.</p></details>
+      </section>
+      <section id="sources">
+        <h2>Official sources</h2>
+        <ul class="sources">
+          <li><a href="https://support.google.com/merchants/answer/6150127?hl=en">Google Merchant Center · Misrepresentation policy</a></li>
+          <li><a href="https://support.google.com/merchants/answer/13585221?hl=en">Google Merchant Center · Request a review</a></li>
+        </ul>
+        <p class="lead">Listings and sources checked December 6, 2026.</p>
+        <a class="related" href="cpanel-to-microsoft-365-email-migration.html">Moving business email to Microsoft 365?</a>
+      </section>
+    </article>
+  </div>
+</main>
+<footer class="site-footer"><div class="footer-inner"><span>© 2026 KokoroFlow · Independent buying guides</span><div class="footer-links"><a href="https://www.kokoroflow.net/about.html">About</a> · <a href="https://www.kokoroflow.net/contact.html">Contact</a> · <a href="https://www.kokoroflow.net/privacy.html">Privacy</a> · <a href="https://www.kokoroflow.net/affiliate-disclosure.html">Affiliate Disclosure</a></div></div></footer>
+<script>
+(() => {
+  const affiliateDisclosure = document.querySelector('[data-affiliate-disclosure]');
+  let enabledLinks = 0;
+  for (const link of document.querySelectorAll('a[data-affiliate-url]')) {
+    const url = link.dataset.affiliateUrl.trim();
+    if (!url) continue;
+    try {
+      const target = new URL(url);
+      if (target.protocol !== 'https:' || target.username || target.password) continue;
+      link.href = target.href;
+      link.rel = 'sponsored noopener';
+      link.closest('.card').querySelector('.link-note').hidden = false;
+      enabledLinks += 1;
+    } catch {
+      // The public listing remains available if the tracking link is invalid.
+    }
+  }
+  affiliateDisclosure.hidden = enabledLinks === 0;
+
+  const checklist = document.querySelector('.checklist');
+  const key = 'kokoroflow.guide.' + checklist.dataset.guide + '.v1';
+  const checks = [...checklist.querySelectorAll('input[type="checkbox"]')];
+  const output = checklist.querySelector('output');
+  const meter = checklist.querySelector('progress');
+  const reset = checklist.querySelector('button');
+  const update = (save) => {
+    const selected = checks.filter((check) => check.checked).map((check) => check.value);
+    meter.value = selected.length;
+    output.textContent = selected.length + ' of ' + checks.length + ' checked';
+    reset.disabled = selected.length === 0;
+    if (!save) return;
+    try {
+      if (selected.length) localStorage.setItem(key, JSON.stringify(selected));
+      else localStorage.removeItem(key);
+    } catch {
+      // The checklist still works when the browser blocks storage.
+    }
+  };
+  try {
+    const saved = JSON.parse(localStorage.getItem(key) || '[]');
+    if (Array.isArray(saved)) {
+      for (const check of checks) check.checked = saved.includes(check.value);
+    }
+  } catch {
+    // Start with the default checklist if the saved value is unavailable.
+  }
+  update(false);
+  checklist.querySelector('.checkbar').hidden = false;
+  checklist.addEventListener('change', () => update(true));
+  reset.addEventListener('click', () => {
+    for (const check of checks) check.checked = false;
+    update(true);
+    checks[0].focus();
+  });
+
+  const copy = document.querySelector('[data-copy]');
+  const brief = document.querySelector('#brief');
+  const status = document.querySelector('[data-copy-status]');
+  copy.hidden = false;
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(brief.value);
+      status.textContent = 'Copied.';
+    } catch {
+      brief.focus();
+      brief.select();
+      status.textContent = 'Text selected. Use your device’s Copy command.';
+    }
+  });
+})();
+</script>
+</body>
+</html>

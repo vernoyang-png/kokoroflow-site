@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta name="robots" content="noindex, follow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Move cPanel email to Microsoft 365 | KokoroFlow</title>
+<meta name="description" content="Plan a cPanel to Microsoft 365 email migration for a small business. Check what IMAP moves, prepare your cutover, and compare two Fiverr services.">
+<link rel="canonical" href="https://www.kokoroflow.net/Evaluation/cpanel-to-microsoft-365-email-migration.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KokoroFlow">
+<meta property="og:title" content="Move cPanel email to Microsoft 365">
+<meta property="og:description" content="Plan a cPanel to Microsoft 365 email migration for a small business. Check what IMAP moves, prepare your cutover, and compare two Fiverr services.">
+<meta property="og:url" content="https://www.kokoroflow.net/Evaluation/cpanel-to-microsoft-365-email-migration.html">
+<meta property="og:image" content="https://www.kokoroflow.net/kokoroflow-logo.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="theme-color" content="#f7f7ff">
+<link rel="icon" type="image/jpeg" href="../kokoroflow-logo.jpg">
+<style>
+/* Light Aurora palette (matches aurora.css) */
+:root{color-scheme:light;--page:#f7f7ff;--white:rgba(255,255,255,.8);--ink:#1d1b3a;--muted:#4a4866;--line:rgba(92,84,180,.2);--green:#4f46c8;--green-dark:#3b33a8;--accent-text:#a8326b;--wash:#efedff;--field:#8f8ab8;--outside:clamp(18px,4vw,56px);font-family:"Segoe UI",system-ui,sans-serif}
+body.mail{--green:#0d6b7c;--green-dark:#0a5563;--wash:#e3f4f6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);line-height:1.62}
+a{color:var(--green-dark);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+button,textarea,input{font:inherit}
+button,a,input,textarea,summary{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:var(--outside)}
+.skip{position:absolute;top:5px;left:12px;z-index:20;padding:10px;background:#fff;transform:translateY(-150%)}
+.skip:focus{transform:none}
+/* site header & footer: same structure as the other Evaluation guides */
+.site-header{position:sticky;top:0;z-index:10}
+.nav{max-width:1240px;margin:0 auto;padding:14px var(--outside);display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:inline-flex;align-items:center;text-decoration:none}
+.brand-logo{width:auto;height:44px;max-width:164px;display:block;object-fit:contain;border-radius:6px}
+.nav-links{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.nav-links a{padding:8px 12px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.92rem;color:var(--muted)}
+.site-footer{margin-top:20px}
+.footer-inner{max-width:1240px;margin:0 auto;padding:28px var(--outside);display:flex;justify-content:space-between;gap:16px 20px;flex-wrap:wrap;color:var(--muted);font-size:.9rem}
+.footer-links a{text-decoration:none;font-weight:600;color:var(--green-dark)}
+.crumb{font-size:.83rem;color:var(--muted);margin:21px 0 16px}
+.crumb span{margin-inline:8px;color:var(--muted)}
+/* hero: light glass instead of the old dark block */
+.hero{background:rgba(255,255,255,.72);color:var(--ink);border:1px solid rgba(255,255,255,.85);box-shadow:0 1px 2px rgba(60,52,140,.06),0 12px 32px rgba(80,70,170,.10);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);border-radius:26px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(240px,1fr);gap:clamp(24px,4vw,58px);align-items:center;padding:clamp(24px,4.7vw,62px);overflow:hidden}
+.kicker{margin:0 0 13px;color:var(--accent-text);font-size:.78rem;font-weight:750;letter-spacing:.09em;text-transform:uppercase}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(2.35rem,5.1vw,4.4rem);letter-spacing:-.061em;line-height:1.02;margin-bottom:21px;max-width:12ch;text-wrap:balance}
+h2{font-size:clamp(1.62rem,3vw,2.4rem);letter-spacing:-.042em;line-height:1.12;margin-bottom:12px;text-wrap:balance}
+h3{letter-spacing:-.019em;font-size:1.11rem;line-height:1.31;margin-bottom:9px}
+.hero p.intro{color:var(--muted);max-width:51ch;font-size:clamp(1rem,1.8vw,1.16rem);margin-bottom:24px}
+.hero-actions a,.button{display:inline-flex;min-height:44px;align-items:center;justify-content:center;gap:8px;padding:9px 16px;border-radius:999px;border:1px solid transparent;font-weight:720;text-decoration:none}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+.hero .primary{background:linear-gradient(120deg,#4f46c8,#0d6b7c);color:#fff;box-shadow:0 6px 18px rgba(79,70,200,.22)}
+.hero .primary:hover{filter:brightness(1.08)}
+.hero .secondary{background:rgba(255,255,255,.8);border-color:#b9b2ec;color:#3b33a8}
+.hero .secondary:hover{background:#fff}
+.panel{border:1px solid rgba(92,84,180,.18);border-radius:18px;padding:clamp(16px,2.7vw,28px);background:linear-gradient(140deg,#f1eeff,#e6f6f3)}
+.panel h2{font-size:1rem;letter-spacing:0;color:var(--ink);margin-bottom:14px}
+.signal{font-size:clamp(1.14rem,2vw,1.5rem);line-height:1.23;color:var(--green-dark);font-weight:750;margin-bottom:4px}
+.panel-note{color:var(--muted);font-size:.82rem;margin-bottom:14px}
+.panel dl{margin:0}
+.panel dl div{display:grid;gap:2px;border-top:1px solid rgba(92,84,180,.2);padding:9px 0}
+.panel dl div:last-child{padding-bottom:0}
+.panel dt{font-weight:730;font-size:.81rem;color:var(--ink)}
+.panel dd{margin:0;font-size:.85rem;color:var(--muted)}
+.content-grid{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(24px,5vw,65px);padding-block:clamp(30px,5vw,62px)}
+.sidebar{align-self:start;position:sticky;top:96px;background:var(--white);padding:17px;border:1px solid var(--line);border-radius:14px}
+.sidebar h2{font-size:.8rem;letter-spacing:.055em;text-transform:uppercase;margin-bottom:8px}
+.sidebar ul{margin:0;padding:0;list-style:none}
+.sidebar a{display:block;padding:6px 0;font-size:.89rem}
+.article{min-width:0}
+main .article{border:0;box-shadow:none;background:none}
+.article section{margin-bottom:42px;scroll-margin-top:20px}
+.article section:last-child{margin-bottom:0}
+.lead,.triage p,.card p{color:var(--muted)}
+.lead{max-width:72ch}
+.triage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:19px}
+.triage div,.card,.checklist,.brief{background:var(--white);border:1px solid var(--line);border-radius:15px}
+.triage div{padding:15px}
+.triage p,.card p{margin-bottom:0;font-size:.94rem}
+.checklist{overflow:hidden}
+.checkbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 17px;background:var(--wash)}
+.checkbar div{display:grid;gap:4px}
+progress{width:100%;height:8px;accent-color:var(--green)}
+.checkbar output{font-size:.84rem;font-weight:700;color:var(--green-dark)}
+.subtle{background:white;color:var(--green-dark);border:1px solid var(--line);border-radius:8px;padding:5px 10px;min-height:40px;cursor:pointer}
+.subtle:hover{border-color:var(--green)}
+.subtle:disabled{opacity:.6;cursor:default}
+.checkline{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;align-items:start;padding:13px 17px;border-top:1px solid var(--line);cursor:pointer}
+.checkline:first-of-type{border-top:0}
+.checkline:hover,.checkline:has(input:checked){background:var(--wash)}
+.checkline input{width:18px;height:18px;margin:4px 0 0;accent-color:var(--green)}
+.checkline b,.checkline small{display:block}
+.checkline small{font-size:.87rem;color:var(--muted)}
+.disclosure{font-size:.86rem;color:var(--muted);padding:10px 12px;background:var(--wash);border-left:3px solid var(--green);border-radius:0 7px 7px 0}
+.shopcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.card{padding:17px;display:flex;flex-direction:column;align-items:flex-start}
+.card .vendor{font-weight:750;font-size:.76rem;letter-spacing:.05em;color:var(--green-dark);margin-bottom:6px}
+.card p{margin-bottom:16px}
+.card .button{margin-top:auto;background:linear-gradient(120deg,#4f46c8,#0d6b7c);color:#fff}
+.card .button:hover{filter:brightness(1.08)}
+.link-note{font-size:.77rem;color:var(--muted);margin-top:7px}
+.brief{padding:15px;margin-top:14px}
+.brief label{display:block;font-weight:720;margin-bottom:8px}
+textarea{display:block;width:100%;resize:vertical;min-height:140px;border:1px solid var(--field);border-radius:8px;padding:9px;background:#fff;color:var(--ink);font-size:.9rem}
+.brief-actions{margin-top:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.status{font-size:.85rem;color:var(--muted)}
+details{background:var(--white);border:1px solid var(--line);border-radius:11px;padding:10px 13px;margin-bottom:8px}
+summary{font-weight:720;cursor:pointer;padding:4px 0}
+details p{margin:7px 0 4px;color:var(--muted)}
+.sources{padding-left:20px}
+.sources li{margin-block:5px}
+.related{display:inline-block;font-weight:720}
+@media(max-width:850px){.content-grid{display:block}.sidebar{position:static;margin-bottom:27px}.sidebar ul{display:flex;gap:0 20px;flex-wrap:wrap}}
+@media(max-width:665px){.hero{grid-template-columns:1fr;border-radius:20px}.hero h1{max-width:15ch}.triage,.shopcards{grid-template-columns:1fr}.panel dl div{grid-template-columns:minmax(95px,1fr) minmax(0,2fr)}}
+@media(max-width:600px){.nav{flex-direction:column;align-items:flex-start;gap:8px}.nav-links{justify-content:flex-start}}
+@media(max-width:410px){.hero-actions a{width:100%}.panel dl div{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.site-header,.crumb,.hero-actions,.sidebar,.checkbar button,.brief-actions,.site-footer{display:none}.hero{color:#111;background:white;border:1px solid #aaa;display:block;padding:16px}.hero p,.hero p.intro{color:#111}.panel{display:none}.content-grid{display:block}.article section{margin-bottom:22px}.triage div,.card,.checkline{break-inside:avoid}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Move cPanel email to Microsoft 365", "description": "Plan a cPanel to Microsoft 365 email migration for a small business. Check what IMAP moves, prepare your cutover, and compare two Fiverr services.", "author": {"@type": "Organization", "name": "KokoroFlow", "url": "https://www.kokoroflow.net/"}, "publisher": {"@type": "Organization", "name": "KokoroFlow", "logo": {"@type": "ImageObject", "url": "https://www.kokoroflow.net/kokoroflow-logo.jpg"}}, "datePublished": "2026-12-06", "dateModified": "2026-12-06", "inLanguage": "en-US", "mainEntityOfPage": "https://www.kokoroflow.net/Evaluation/cpanel-to-microsoft-365-email-migration.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kokoroflow.net/"}, {"@type": "ListItem", "position": 2, "name": "Buying Guides", "item": "https://www.kokoroflow.net/Evaluation/index.html"}, {"@type": "ListItem", "position": 3, "name": "Microsoft 365 email migration", "item": "https://www.kokoroflow.net/Evaluation/cpanel-to-microsoft-365-email-migration.html"}]}]}</script>
+<meta name="google-adsense-account" content="ca-pub-7127191372584167">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7127191372584167" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="../aurora.css">
+</head>
+<body class="mail">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><nav class="nav" aria-label="Primary"><a class="brand" href="https://www.kokoroflow.net/"><img class="brand-logo" src="../kokoroflow-logo.jpg" alt="KokoroFlow" width="1024" height="559"></a><div class="nav-links"><a href="https://www.kokoroflow.net/7tools.html">All Tools</a><a href="https://www.kokoroflow.net/Evaluation/index.html">Buying Guides</a></div></nav></header>
+<main class="wrap" id="main">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="https://www.kokoroflow.net/Evaluation/index.html">Buying Guides</a><span aria-hidden="true">/</span><span aria-current="page">Microsoft 365 email migration</span></nav>
+  <header class="hero">
+    <div>
+      <p class="kicker">Small Business IT</p>
+      <h1>Move cPanel email to Microsoft 365</h1>
+      <p class="intro">Moving a small team off cPanel or Roundcube? Inventory your mailboxes, work out what IMAP can carry, and use a clear scope to compare migration quotes.</p>
+      <div class="hero-actions">
+        <a class="primary" href="#checklist">Open checklist</a>
+        <a class="secondary" href="#services">Compare Fiverr services</a>
+      </div>
+    </div>
+    <aside class="panel" aria-labelledby="panel-title">
+      <h2 id="panel-title">Plan the mail cutover</h2>
+      <p class="signal">cPanel → Microsoft 365</p>
+      <p class="panel-note">A typical hosted IMAP email migration</p>
+      <dl>
+        <div><dt>Before the move</dt><dd>Inventory mailboxes and aliases</dd></div>
+        <div><dt>Cutover</dt><dd>Route new mail via the MX record</dd></div>
+        <div><dt>Afterward</dt><dd>Verify both mail flow and history</dd></div>
+      </dl>
+    </aside>
+  </header>
+  <div class="content-grid">
+    <nav class="sidebar" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#start">Where to start</a></li>
+        <li><a href="#checklist">Checklist</a></li>
+        <li><a href="#services">Compare Fiverr services</a></li>
+        <li><a href="#faq">Common questions</a></li>
+        <li><a href="#sources">Official sources</a></li>
+      </ul>
+    </nav>
+    <article class="article" aria-label="Microsoft 365 email migration guide">
+      <section id="start">
+        <h2>Decide what needs to move</h2>
+        <div class="triage">
+          <div><h3>Mail and server folders</h3><p>IMAP can copy messages and server-side folders. Inventory mailbox sizes and sample inbox, sent and archive folders.</p></div>
+          <div><h3>Calendars and contacts</h3><p>Plan a separate export or migration method for calendars, contacts and tasks. Check for any local Outlook archives or POP-only mail.</p></div>
+          <div><h3>Shared addresses and routing</h3><p>List addresses such as info@ and billing@. Decide which need a shared mailbox, a group, an alias or forwarding.</p></div>
+        </div>
+      </section>
+      <section id="checklist">
+        <h2>Migration and cutover checklist</h2>
+        <p class="lead">Use this for your own plan or to check that a freelancer’s proposal covers the same milestones.</p>
+        <div class="checklist" data-guide="cpanel-to-microsoft-365-email-migration">
+          <div class="checkbar" hidden>
+            <div><output aria-live="polite">0 of 6 checked</output><progress aria-label="Checklist progress" value="0" max="6"></progress></div>
+            <button class="subtle" type="button" disabled>Reset</button>
+          </div>
+          <label class="checkline"><input type="checkbox" value="1"><span><b>Inventory your source mailboxes</b><small>Record counts, approximate sizes, aliases, forwarders and shared addresses. Identify mail stored only on a user’s device.</small></span></label>
+          <label class="checkline"><input type="checkbox" value="2"><span><b>Prepare the destination</b><small>Confirm domain verification, which Microsoft 365 licenses include the mailboxes you need, and the source-to-destination mailbox mapping.</small></span></label>
+          <label class="checkline"><input type="checkbox" value="3"><span><b>Run a pilot</b><small>Move one representative mailbox and compare sample mail, attachments and folder history before scheduling the rest of the team.</small></span></label>
+          <label class="checkline"><input type="checkbox" value="4"><span><b>Plan routing and DNS changes</b><small>Identify who controls DNS, agree on a cutover window and rollback plan, and include website forms and other authorized mail senders in the tests.</small></span></label>
+          <label class="checkline"><input type="checkbox" value="5"><span><b>Verify after switching MX</b><small>Test inbound and outbound mail from an external account. Check aliases, shared addresses, recent messages and access from Outlook or a phone.</small></span></label>
+          <label class="checkline"><input type="checkbox" value="6"><span><b>Finish synchronization and handoff</b><small>Confirm that late-arriving mail and migration exceptions are handled. Keep the old service available until the agreed verification and rollback window are complete.</small></span></label>
+        </div>
+      </section>
+      <section id="services">
+        <h2>Compare Microsoft 365 migration help on Fiverr</h2>
+        <p class="lead">These listings describe cPanel or hosted IMAP migrations. Compare written quotes using the same mailbox count, storage and cutover requirements. Check current pricing and package scope on Fiverr before ordering.</p>
+        <p class="lead">KokoroFlow has not ordered from these sellers. Each summary below describes the seller’s public Fiverr listing as checked on December 6, 2026. It is not a review of their work.</p>
+        <p class="disclosure" data-affiliate-disclosure hidden><strong>Sponsored links.</strong> KokoroFlow may earn a commission from Fiverr if you buy through a button marked “Sponsored link.” The price you pay is the same.</p>
+        <div class="shopcards">
+          <!-- After Fiverr Affiliates approval: put your affiliate deep link for each listing in data-affiliate-url, then remove the noindex meta tag and add this page to sitemap.xml. The disclosure and "Sponsored link" labels appear automatically. -->
+          <article class="card">
+            <p class="vendor">Kashif Nadeem</p>
+            <h3>Microsoft 365 setup and migration</h3>
+            <p>The listing describes destination setup, user mapping, DNS cutover and validation. Ask which tasks and mailbox sizes your package covers.</p>
+            <a class="button" href="https://www.fiverr.com/kashif86/assist-with-office365-setup-migrations-and-management" data-affiliate-url="" id="mail-kashif86" target="_blank" rel="noopener" aria-label="View Kashif Nadeem on Fiverr (opens in a new tab)">View on Fiverr <span aria-hidden="true">↗</span></a>
+            <small class="link-note" hidden>Sponsored link</small>
+          </article>
+          <article class="card">
+            <p class="vendor">Tom (tommiekiddy)</p>
+            <h3>Hosted mail and MX cutover</h3>
+            <p>The listing describes moving messages and folders, switching MX and verifying sending and receiving. Ask about shared addresses, mailbox sizes and any separate setup fee.</p>
+            <a class="button" href="https://www.fiverr.com/tommiekiddy/migrate-imap-email-accounts-microsoftoffice-365" data-affiliate-url="" id="mail-tommiekiddy" target="_blank" rel="noopener" aria-label="View Tom (tommiekiddy) on Fiverr (opens in a new tab)">View on Fiverr <span aria-hidden="true">↗</span></a>
+            <small class="link-note" hidden>Sponsored link</small>
+          </article>
+        </div>
+        <div class="brief">
+          <label for="brief">Message template for requesting a quote</label>
+          <textarea id="brief" readonly rows="5">Hello, we are moving [number] cPanel or Roundcube mailboxes to Microsoft 365. Our largest mailbox is about [size], and we have [number] aliases or shared addresses. Please quote for destination setup if needed, a pilot, migration of mail history, MX cutover, and verification afterward. List any extra costs for licenses, calendars, contacts, local archives or post-cutover support.</textarea>
+          <div class="brief-actions">
+            <button class="subtle" type="button" data-copy hidden>Copy message</button>
+            <span class="status" data-copy-status role="status"></span>
+          </div>
+        </div>
+      </section>
+      <section id="faq">
+        <h2>Common questions</h2>
+        <details><summary>Can we keep our current email addresses?</summary><p>You can use the same addresses when your custom domain is verified and the corresponding mailboxes or aliases are configured in Microsoft 365. The cutover changes where new mail is sent.</p></details>
+        <details><summary>Will IMAP copy calendars or contacts?</summary><p>Standard IMAP migration covers email folders. Plan separate handling for calendars, contacts, tasks and any archives that live only on a local device.</p></details>
+        <details><summary>How should we compare prices?</summary><p>Ask for the project total and the supported mailbox count and sizes. Confirm how setup, DNS work, licenses, archives and post-cutover support are priced.</p></details>
+      </section>
+      <section id="sources">
+        <h2>Official sources</h2>
+        <ul class="sources">
+          <li><a href="https://learn.microsoft.com/en-us/exchange/mailbox-migration/migrating-imap-mailboxes/migrating-imap-mailboxes">Microsoft Learn · IMAP migration planning and limits</a></li>
+          <li><a href="https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider">Microsoft Learn · Microsoft 365 DNS records</a></li>
+        </ul>
+        <p class="lead">Listings and sources checked December 6, 2026.</p>
+        <a class="related" href="shopify-google-merchant-center-suspension.html">Troubleshooting a Shopify Merchant Center suspension?</a>
+      </section>
+    </article>
+  </div>
+</main>
+<footer class="site-footer"><div class="footer-inner"><span>© 2026 KokoroFlow · Independent buying guides</span><div class="footer-links"><a href="https://www.kokoroflow.net/about.html">About</a> · <a href="https://www.kokoroflow.net/contact.html">Contact</a> · <a href="https://www.kokoroflow.net/privacy.html">Privacy</a> · <a href="https://www.kokoroflow.net/affiliate-disclosure.html">Affiliate Disclosure</a></div></div></footer>
+<script>
+(() => {
+  const affiliateDisclosure = document.querySelector('[data-affiliate-disclosure]');
+  let enabledLinks = 0;
+  for (const link of document.querySelectorAll('a[data-affiliate-url]')) {
+    const url = link.dataset.affiliateUrl.trim();
+    if (!url) continue;
+    try {
+      const target = new URL(url);
+      if (target.protocol !== 'https:' || target.username || target.password) continue;
+      link.href = target.href;
+      link.rel = 'sponsored noopener';
+      link.closest('.card').querySelector('.link-note').hidden = false;
+      enabledLinks += 1;
+    } catch {
+      // The public listing remains available if the tracking link is invalid.
+    }
+  }
+  affiliateDisclosure.hidden = enabledLinks === 0;
+
+  const checklist = document.querySelector('.checklist');
+  const key = 'kokoroflow.guide.' + checklist.dataset.guide + '.v1';
+  const checks = [...checklist.querySelectorAll('input[type="checkbox"]')];
+  const output = checklist.querySelector('output');
+  const meter = checklist.querySelector('progress');
+  const reset = checklist.querySelector('button');
+  const update = (save) => {
+    const selected = checks.filter((check) => check.checked).map((check) => check.value);
+    meter.value = selected.length;
+    output.textContent = selected.length + ' of ' + checks.length + ' checked';
+    reset.disabled = selected.length === 0;
+    if (!save) return;
+    try {
+      if (selected.length) localStorage.setItem(key, JSON.stringify(selected));
+      else localStorage.removeItem(key);
+    } catch {
+      // The checklist still works when the browser blocks storage.
+    }
+  };
+  try {
+    const saved = JSON.parse(localStorage.getItem(key) || '[]');
+    if (Array.isArray(saved)) {
+      for (const check of checks) check.checked = saved.includes(check.value);
+    }
+  } catch {
+    // Start with the default checklist if the saved value is unavailable.
+  }
+  update(false);
+  checklist.querySelector('.checkbar').hidden = false;
+  checklist.addEventListener('change', () => update(true));
+  reset.addEventListener('click', () => {
+    for (const check of checks) check.checked = false;
+    update(true);
+    checks[0].focus();
+  });
+
+  const copy = document.querySelector('[data-copy]');
+  const brief = document.querySelector('#brief');
+  const status = document.querySelector('[data-copy-status]');
+  copy.hidden = false;
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(brief.value);
+      status.textContent = 'Copied.';
+    } catch {
+      brief.focus();
+      brief.select();
+      status.textContent = 'Text selected. Use your device’s Copy command.';
+    }
+  });
+})();
+</script>
+</body>
+</html>
