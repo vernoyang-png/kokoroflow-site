@@ -1,0 +1,465 @@
+<!doctype html><html lang="zh-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>免費匹克球循環賽／輪轉配對產生器 – 雙打換搭檔、排場地、記比分 | KokoroFlow</title><meta name="description" content="免費匹克球循環賽與雙打輪轉配對產生器：輸入名單與場地數，自動排出換搭檔對戰表、平均輪流休息，可記比分、看排名、複製到 LINE。免上傳、免帳號，私人資料只在瀏覽器運算。"><link rel="canonical" href="https://www.kokoroflow.net/Tools/pickleball-round-robin-zh.html"><link rel="alternate" hreflang="en" href="https://www.kokoroflow.net/Tools/pickleball-round-robin.html"><link rel="alternate" hreflang="zh-Hant" href="https://www.kokoroflow.net/Tools/pickleball-round-robin-zh.html"><link rel="alternate" hreflang="x-default" href="https://www.kokoroflow.net/Tools/pickleball-round-robin.html"><meta property="og:title" content="免費匹克球循環賽／輪轉配對產生器 – 雙打換搭檔、排場地、記比分 | KokoroFlow"><meta property="og:description" content="免費匹克球循環賽與雙打輪轉配對產生器：輸入名單與場地數，自動排出換搭檔對戰表、平均輪流休息，可記比分、看排名、複製到 LINE。免上傳、免帳號，私人資料只在瀏覽器運算。"><meta property="og:type" content="website"><meta property="og:url" content="https://www.kokoroflow.net/Tools/pickleball-round-robin-zh.html"><meta property="og:image" content="https://www.kokoroflow.net/kokoroflow-logo.jpg"><meta name="theme-color" content="#f7f7ff"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "匹克球循環賽／輪轉配對產生器", "applicationCategory": "SportsApplication", "operatingSystem": "Any (Web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, "description": "免費匹克球循環賽與雙打輪轉配對產生器：輸入名單與場地數，自動排出換搭檔對戰表、平均輪流休息，可記比分、看排名、複製到 LINE。免上傳、免帳號，私人資料只在瀏覽器運算。", "url": "https://www.kokoroflow.net/Tools/pickleball-round-robin-zh.html", "inLanguage": "zh-TW", "featureList": ["雙打每輪換搭檔", "雙打固定搭檔循環賽", "單打循環賽", "任意人數與場地數", "平均輪流休息", "輸入比分、即時排名", "列印、複製文字、分享連結"], "isAccessibleForFree": true, "browserRequirements": "Requires JavaScript", "publisher": {"@type": "Organization", "@id": "https://www.kokoroflow.net/#organization", "name": "KokoroFlow", "url": "https://www.kokoroflow.net/"}, "dateModified": "2026-12-09"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://www.kokoroflow.net/index-zh.html"}, {"@type": "ListItem", "position": 2, "name": "中文工具箱", "item": "https://www.kokoroflow.net/free-tools-zh.html"}, {"@type": "ListItem", "position": 3, "name": "匹克球循環賽產生器", "item": "https://www.kokoroflow.net/Tools/pickleball-round-robin-zh.html"}]}, {"@type": "FAQPage", "inLanguage": "zh-TW", "mainEntity": [{"@type": "Question", "name": "8 個人打匹克球雙打輪轉，要排幾輪？", "acceptedAnswer": {"@type": "Answer", "text": "8 人、2 個場地時，每輪所有人都上場；大約排 7 輪，每個人可以和大部分球友各搭檔一次。單打循環賽 8 人要 7 輪、共 28 場。"}}, {"@type": "Question", "name": "匹克球循環賽總共要打幾場？", "acceptedAnswer": {"@type": "Answer", "text": "N 支隊伍（或 N 位單打球員）全部互打一次，共 N ×（N − 1）÷ 2 場：4 隊 6 場、5 隊 10 場、6 隊 15 場、8 隊 28 場、10 隊 45 場。隊數是偶數要打 N − 1 輪，奇數要打 N 輪（每輪有一隊休息）。"}}, {"@type": "Question", "name": "人數不是 4 的倍數怎麼辦？", "acceptedAnswer": {"@type": "Answer", "text": "多出來的人輪流下場休息。系統會優先讓休息次數最少的人休息，也會避免同一個人連續兩輪都休息。"}}, {"@type": "Question", "name": "匹克球的「廚房」是什麼？", "acceptedAnswer": {"@type": "Answer", "text": "廚房是球網兩側各 7 英尺（約 2.13 公尺）的非截擊區。在廚房裡不能截擊（球落地前直接打），截擊時踩到廚房或廚房線也算失誤；不截擊的時候可以站在廚房裡。"}}, {"@type": "Question", "name": "什麼是匹克球的雙彈跳規則？", "acceptedAnswer": {"@type": "Answer", "text": "發球後，接發球方要等球落地彈起才能回擊，接著發球方也要等球落地才能回擊。雙方各讓球落地一次之後，才可以截擊。"}}, {"@type": "Question", "name": "匹克球怎麼計分？", "acceptedAnswer": {"@type": "Answer", "text": "傳統計分只有發球方能得分，一般打到 11 分、領先 2 分獲勝。雙打報分是三個數字：發球方分數、接發球方分數、發球員號碼，每局開始報「0－0－2」。也有球團採用每球得分制，不論誰發球，贏一球就得一分。"}}, {"@type": "Question", "name": "名單會上傳到網路嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會。名單和比分只留在您的瀏覽器裡；分享連結是把對戰表存在網址中，只有您自己傳出去的人看得到。"}}]}, {"@type": "HowTo", "inLanguage": "zh-TW", "name": "如何排匹克球循環賽對戰表", "totalTime": "PT2M", "estimatedCost": {"@type": "MonetaryAmount", "currency": "TWD", "value": "0"}, "step": [{"@type": "HowToStep", "position": 1, "name": "選擇每輪換搭檔、固定搭檔或單打。", "text": "選擇每輪換搭檔、固定搭檔或單打。"}, {"@type": "HowToStep", "position": 2, "name": "輸入可用場地數。", "text": "輸入可用場地數。"}, {"@type": "HowToStep", "position": 3, "name": "貼上球員或隊伍名單，一行一個。", "text": "貼上球員或隊伍名單，一行一個。"}, {"@type": "HowToStep", "position": 4, "name": "按「產生對戰表」。", "text": "按「產生對戰表」。"}, {"@type": "HowToStep", "position": 5, "name": "打完輸入比分，排名自動更新。", "text": "打完輸入比分，排名自動更新。"}]}]}</script><style>
+    :root { --bg:#f7f4ee; --surface:#fffdf8; --surface-2:#eee7dc; --text:#202124; --muted:#5f6368; --line:#ded7cc; --accent:#2f6f62; --accent-2:#b35a2a; --accent-soft:#e6f1ed; --shadow:0 16px 50px rgba(32,33,36,.08); --radius:8px; --wrap:760px; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--text); background:var(--bg); line-height:1.7; text-size-adjust:100%; }
+    a { color:inherit; }
+    .skip-link { position:absolute; left:16px; top:-48px; z-index:20; background:var(--text); color:#fff; padding:10px 14px; border-radius:6px; transition:top .2s; }
+    .skip-link:focus { top:16px; }
+    .site-header { position:sticky; top:0; z-index:10; border-bottom:1px solid rgba(222,215,204,.9); background:rgba(247,244,238,.94); backdrop-filter:blur(14px); }
+    .nav { max-width:1120px; margin:0 auto; padding:14px 24px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { display:inline-flex; align-items:center; gap:10px; text-decoration:none; font-weight:800; white-space:nowrap; color:var(--text); }
+    .nav-links { display:flex; align-items:center; gap:6px; flex-wrap:wrap; justify-content:flex-end; }
+    .nav-links a { min-height:40px; display:inline-flex; align-items:center; padding:8px 12px; border-radius:999px; color:var(--muted); text-decoration:none; font-size:15px; font-weight:500; }
+    .nav-links a:hover, .nav-links a[aria-current="page"] { color:var(--text); background:var(--surface); }
+    .lang-switch { font-size:13px; font-weight:700; color:var(--accent) !important; border:1px solid var(--line); }
+
+    main { max-width:var(--wrap); margin:0 auto; padding:0 24px 72px; }
+    .page-hero { margin:52px auto 30px; text-align:center; }
+    .eyebrow { margin:0 0 14px; color:var(--accent); font-size:13px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+    h1, h2, h3, p { margin-top:0; }
+    h1 { margin-bottom:14px; font-size:clamp(28px, 5vw, 42px); line-height:1.2; }
+    .lead { color:var(--muted); font-size:clamp(15px, 2vw, 17px); max-width:520px; margin:0 auto; }
+
+    .block { padding:28px; border:1px solid var(--line); border-radius:var(--radius); background:var(--surface); box-shadow:var(--shadow); }
+    section.section { margin-top:20px; }
+
+    label { display:block; font-size:14px; font-weight:700; margin-bottom:8px; color:var(--text); }
+    .hint { display:block; font-size:12.5px; font-weight:500; color:var(--muted); margin:-4px 0 10px; }
+    textarea { width:100%; min-height:120px; padding:14px; border:1px solid var(--line); border-radius:var(--radius); font:inherit; font-size:15px; color:var(--text); background:var(--bg); resize:vertical; outline:none; transition:border-color .15s, box-shadow .15s; }
+    textarea:focus { border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft); }
+    textarea::placeholder { color:#9aa0a6; }
+
+    /* --- Wheel --- */
+
+    .btn { display:inline-flex; align-items:center; justify-content:center; width:100%; min-height:50px; margin-top:20px; padding:12px 20px; border:none; border-radius:999px; background:var(--accent-2); color:#fff; font:inherit; font-size:16px; font-weight:800; letter-spacing:.01em; cursor:pointer; transition:background-color .15s, transform .05s, box-shadow .15s; box-shadow:0 10px 24px rgba(179,90,42,.28); }
+    .btn:hover { background:#9c4c21; }
+    .btn:active { transform:scale(.98); }
+    .btn-secondary { background:var(--surface-2); color:var(--text); box-shadow:none; }
+    .btn-secondary:hover { background:#e3dbcc; }
+    .btn[disabled] { opacity:.55; cursor:not-allowed; box-shadow:none; }
+
+
+
+    .steps { margin:0; padding:0; list-style:none; counter-reset:step; }
+    .steps li { counter-increment:step; position:relative; padding:0 0 0 40px; margin-bottom:16px; color:var(--muted); font-size:14.5px; }
+    .steps li::before { content:counter(step); position:absolute; left:0; top:-2px; width:26px; height:26px; border-radius:50%; background:var(--accent); color:#fff; font-size:13px; font-weight:800; display:flex; align-items:center; justify-content:center; }
+    .steps strong { color:var(--text); }
+
+    .notice { padding:14px 16px; border-radius:var(--radius); background:var(--surface-2); color:var(--muted); font-size:13.5px; border:1px solid var(--line); }
+
+    .site-footer { border-top:1px solid var(--line); background:var(--surface); margin-top:40px; }
+    .footer-inner { max-width:1120px; margin:0 auto; padding:34px 24px; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; color:var(--muted); font-size:14px; }
+    .footer-links a { text-decoration:none; font-weight:600; color:var(--accent); }
+    .footer-links a:hover { text-decoration:underline; }
+
+    @media (max-width:640px) { .nav { align-items:flex-start; flex-direction:column; padding:12px 16px; } .nav-links { width:100%; justify-content:flex-start; gap:4px; } .nav-links a { min-height:42px; padding-inline:10px; font-size:14px; } main { padding:0 16px 46px; } .page-hero { margin-top:36px; } .block { padding:20px; } .footer-inner { padding:28px 16px; } .share-row { flex-direction:column; } .share-row .btn { width:100%; } }
+    a:focus-visible, button:focus-visible, textarea:focus-visible { outline:3px solid var(--accent-2); outline-offset:2px; }
+  
+    .grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; }
+    select, input[type=number] { width:100%; min-height:46px; padding:10px 12px; border:1px solid var(--line); border-radius:var(--radius); font:inherit; font-size:15px; color:var(--text); background:var(--bg); }
+    select:focus, input:focus { border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft); outline:none; }
+    .field-names { margin-top:16px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    .btn-row .btn { width:auto; margin-top:0; flex:1 1 160px; }
+    .btn-row .btn-secondary { flex:0 1 auto; }
+    .msg { color:#a33a2a; font-weight:700; margin:10px 0 0; min-height:1em; }
+    #rr-summary { font-weight:800; margin-bottom:0; }
+    .rr-round { border-top:1px dashed var(--line); padding:14px 0 8px; }
+    .rr-round h3 { margin:0 0 8px; font-size:17px; }
+    .rr-match { display:grid; grid-template-columns:5.5em 1fr 3.2em 2.2em 3.2em 1fr; align-items:center; gap:8px; padding:6px 0; }
+    .rr-court { font-size:13px; font-weight:700; background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:3px 10px; text-align:center; white-space:nowrap; }
+    .rr-side { font-weight:600; }
+    .rr-side:last-child { text-align:right; }
+    .rr-score { width:100%; min-height:42px; text-align:center; padding:6px 4px; border:1px solid var(--line); border-radius:var(--radius); font:inherit; font-size:16px; background:var(--bg); }
+    .rr-vs { color:var(--muted); font-size:13px; text-align:center; }
+    .rr-bye { color:var(--muted); margin:4px 0 0; font-size:14px; }
+    table { width:100%; border-collapse:collapse; font-size:14.5px; }
+    th, td { padding:8px 6px; border-bottom:1px solid var(--line); text-align:center; }
+    th:nth-child(2), td:nth-child(2) { text-align:left; }
+    .tablewrap { overflow-x:auto; }
+    .muted { color:var(--muted); font-size:14px; }
+    .src { font-size:13.5px; color:var(--muted); }
+    .src a { color:var(--accent); }
+    @media (max-width:640px) { .rr-match { grid-template-columns:1fr 3em 1.8em 3em 1fr; } .rr-court { grid-column:1/-1; justify-self:start; } .rr-side { font-size:14px; } }
+    @media print { .site-header, .page-hero .lead, .ai-facts, .page-updated, #setup, .no-print, .site-footer, .geo-faq, .affiliate-block, .content-block, ins, .skip-link { display:none !important; } body { background:#fff; } .block { box-shadow:none; border:0; padding:0; } .rr-round { break-inside:avoid; } }
+
+    body { font-size:18px; } .hint, .muted { font-size:15px; } .btn { min-height:54px; font-size:17px; } .rr-score { font-size:18px; } .steps li { font-size:16px; }
+  </style><style id="ai-facts-style">.ai-facts{list-style:none;display:flex;flex-wrap:wrap;gap:8px;max-width:1100px;margin:12px auto 20px;padding:0 20px;box-sizing:border-box}.ai-facts li{font-size:.86rem;line-height:1.4;padding:6px 12px;border:1px solid rgba(0,0,0,.12);border-radius:999px;background:rgba(255,255,255,.7)}</style><style id="geo-faq-style">.geo-faq details{border-top:1px solid var(--line,#ddd);padding:12px 0}.geo-faq details:first-of-type{border-top:0}.geo-faq summary{cursor:pointer;font-weight:700}.geo-faq details p{margin:8px 0 0;color:var(--muted,#555)}</style><meta name="google-adsense-account" content="ca-pub-7127191372584167">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7127191372584167" crossorigin="anonymous"></script>
+<style id="page-updated-style">.page-updated{max-width:1100px;margin:0 auto 12px;padding:0 20px;box-sizing:border-box;font-size:.8rem;color:var(--muted,#666)}</style><link rel="stylesheet" href="../aurora.css"><style id="aff-style">.affiliate-block{width:100%;margin:20px auto;padding:20px 24px;border:1px solid var(--line,#ddd);border-radius:12px;background:var(--surface,#fff);box-sizing:border-box}.affiliate-block h2{margin:0 0 8px}.aff-disclosure{font-size:.85rem;color:var(--muted,#555);margin:0 0 12px;padding:8px 12px;background:rgba(0,0,0,.04);border-radius:8px}.aff-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:12px}.aff-card{display:block;padding:14px;border:1px solid var(--line,#ddd);border-radius:10px;text-decoration:none;color:inherit}.aff-card strong{display:block;margin-bottom:4px}.aff-card span{display:block;font-size:.88rem;color:var(--muted,#555)}.aff-card .aff-cta{margin-top:10px;font-weight:700;color:var(--accent,#2f6f62)}</style>
+</head><body>
+<a class="skip-link" href="#main">跳到主要內容</a>
+<header class="site-header"><nav class="nav" aria-label="Primary"><a class="brand" href="https://www.kokoroflow.net/"><img class="brand-logo" src="../kokoroflow-logo.jpg" alt="KokoroFlow"></a><div class="nav-links"><a href="https://www.kokoroflow.net/Tools/pickleball-round-robin.html" class="lang-switch">English</a><a href="https://www.kokoroflow.net/free-tools-zh.html" aria-current="page">中文工具箱</a><a href="https://www.kokoroflow.net/7tools.html">All Tools</a></div></nav></header>
+
+<main id="main">
+  <div class="page-hero">
+    <p class="eyebrow">免費工具 / 匹克球</p>
+    <h1>匹克球循環賽／輪轉配對產生器</h1>
+    <p class="lead">球團練球、社區交流、長青隊聯誼都適用：輸入名單和場地數，排出每輪換搭檔的對戰表，打完就有排名，還能貼到 LINE 群組。第一次打？<a href="#rules">先看基本規則</a>。</p>
+  </div><ul class="ai-facts" aria-label="Key facts"><li>免上傳：名單和比分只留在瀏覽器</li><li>免費：免帳號、免註冊</li><li>方式：換搭檔、固定搭檔、單打</li><li>輸出：列印、複製文字、分享連結</li></ul><p class="page-updated">最後更新：2026 年 12 月</p>
+
+  <section class="section block" id="setup" aria-labelledby="tool-heading">
+    <h2 id="tool-heading" style="position:absolute;width:1px;height:1px;overflow:hidden;">匹克球對戰表產生器</h2>
+    <div class="grid3">
+      <div><label for="rr-mode">比賽方式</label>
+      <select id="rr-mode"><option value="mixer">雙打・每輪換搭檔（最推薦）</option><option value="fixed-doubles">雙打・固定搭檔</option><option value="singles">單打</option></select></div>
+      <div><label for="rr-courts">可用場地數</label><input id="rr-courts" type="number" min="1" max="30" value="2" inputmode="numeric"></div>
+      <div id="rr-rounds-wrap"><label for="rr-rounds">要打幾輪（換搭檔用）</label><input id="rr-rounds" type="number" min="1" max="30" placeholder="自動" inputmode="numeric"></div>
+    </div>
+    <div class="field-names"><label for="rr-names" id="rr-names-label">球員名單</label>
+    <span class="hint">一行一個名字（也可以用逗號、頓號分開）。名字重複會自動加編號。</span>
+    <textarea id="rr-names"></textarea></div>
+    <div class="btn-row">
+      <button class="btn" id="rr-generate" type="button">產生對戰表</button>
+      <button class="btn btn-secondary" id="rr-sample" type="button">先用範例名單試試</button>
+    </div>
+    <p class="msg" id="rr-msg" role="alert"></p>
+  </section>
+
+  <section class="section block" id="rr-output" hidden>
+    <p id="rr-summary" aria-live="polite"></p>
+    <div class="btn-row no-print">
+      <button class="btn btn-secondary" id="rr-print" type="button">列印</button>
+      <button class="btn btn-secondary" id="rr-copy" type="button">複製文字（貼 LINE）</button>
+      <button class="btn btn-secondary" id="rr-share" type="button">複製分享連結</button>
+      <button class="btn btn-secondary" id="rr-reset" type="button">清除比分</button>
+    </div>
+    <div id="rr-rounds-out"></div>
+    <h2>排名</h2>
+    <p class="muted no-print">在格子裡輸入比分，排名會馬上更新（勝場 → 得失分差 → 總得分）。</p>
+    <div class="tablewrap"><table id="rr-table"></table></div>
+  </section>
+
+  <section class="section block content-block" id="quick-answer">
+    <h2>重點摘要</h2>
+    <p>KokoroFlow「匹克球循環賽／輪轉配對產生器」是免費的網頁工具：輸入球員名單和場地數，就能排出匹克球對戰表。支援雙打每輪換搭檔、雙打固定搭檔和單打；人數多於場地時平均輪流休息；排名依勝場數、再依得失分差計算。</p>
+    <h3>循環賽場數速查表</h3>
+    <p class="muted">每隊（或每位單打球員）和其他每一隊各打一次。</p>
+    <div class="tablewrap"><table><thead><tr><th>隊數／人數</th><th>輪數</th><th>總場數</th><th>每隊打幾場</th></tr></thead><tbody><tr><td>4</td><td>3</td><td>6</td><td>3</td></tr><tr><td>5</td><td>5</td><td>10</td><td>4</td></tr><tr><td>6</td><td>5</td><td>15</td><td>5</td></tr><tr><td>7</td><td>7</td><td>21</td><td>6</td></tr><tr><td>8</td><td>7</td><td>28</td><td>7</td></tr><tr><td>10</td><td>9</td><td>45</td><td>9</td></tr></tbody></table></div>
+    <p class="muted">輪數是假設場地夠多、同一輪可以同時開打。場地較少時，工具會把一輪拆成多個時段。</p>
+  </section>
+
+  <section class="section block content-block">
+    <h2>怎麼用？四個步驟</h2>
+    <ol class="steps">
+      <li><strong>選比賽方式。</strong>「每輪換搭檔」每一輪都和不同的人搭檔，最適合球團練球和聯誼；「固定搭檔」是每一隊和其他每一隊各比一次；「單打」是一對一循環賽。</li>
+      <li><strong>填可用場地數。</strong>人數比場地位置多時，多出來的人輪流休息。</li>
+      <li><strong>貼上球友名單</strong>，按「產生對戰表」。</li>
+      <li><strong>打完一場就輸入比分</strong>，排名自動更新。可以列印貼在場邊，或複製貼到 LINE 群組。</li>
+    </ol>
+  </section>
+
+  <section class="section block content-block" id="rules">
+    <h2>第一次打匹克球？基本規則</h2>
+    <h3>1. 場地</h3>
+    <p>單打和雙打用同樣大小的場地：寬 20 英尺、長 44 英尺（約 6.10 × 13.41 公尺）。球網高度在邊線處是 36 英寸（約 91.4 公分），中央是 34 英寸（約 86.4 公分）。</p>
+    <h3>2. 發球</h3>
+    <ul>
+      <li>擊球時手臂要由下往上揮，擊球點要在腰部以下，拍頭不能高過手腕最高的地方。</li>
+      <li>也可以用「落地發球」：讓球先落地彈起再打，這時上面三個限制都不適用。</li>
+      <li>要發到<strong>斜對角</strong>的發球區，每位發球員只有<strong>一次</strong>發球機會。發球碰到廚房線算短球、是失誤。</li>
+    </ul>
+    <h3>3. 雙彈跳規則（新手最常犯錯）</h3>
+    <p>發球後，<strong>接發球方要等球落地彈起才能回擊</strong>，接著<strong>發球方也要等球落地</strong>才能回擊。雙方各讓球落地一次之後，才可以截擊（球落地前直接打）。</p>
+    <h3>4. 廚房（非截擊區）</h3>
+    <p>球網兩側各 7 英尺（約 2.13 公尺）的區域叫「廚房」。<strong>在廚房裡不能截擊</strong>；截擊時踩到廚房或廚房線，或截擊後因為衝力跨進廚房，都算失誤。不截擊的時候可以站在廚房裡。</p>
+    <h3>5. 計分</h3>
+    <ul>
+      <li>傳統計分<strong>只有發球方能得分</strong>，一般打到 11 分、領先 2 分獲勝；比賽也可能打到 15 或 21 分。</li>
+      <li>雙打報分是三個數字：<strong>發球方分數－接發球方分數－發球員號碼（1 或 2）</strong>，每局開始報「0－0－2」，因為每局開始時發球方只有一位發球員。</li>
+      <li>發球方得分後，發球員換到另一邊繼續發；失誤後換搭檔發，兩人都失誤後換對方發球。</li>
+      <li>球碰到任何線都算界內，只有發球碰到廚房線例外。</li>
+    </ul>
+    <p>也有球團採用「每球得分制」：不論哪一方發球，贏一球就得一分。開打前先和球友說好用哪一種。</p>
+    <p class="src">來源：<a href="https://usapickleball.org/what-is-pickleball/official-rules/rules-summary/" target="_blank" rel="noopener">USA Pickleball 規則摘要</a>、<a href="https://pickleballcanada.org/wp-content/uploads/2026/03/2026-Official-Rulebook-EN.pdf" target="_blank" rel="noopener">2026 USA Pickleball 官方規則手冊</a>（第 3.A.1、3.B.6、3.B.7、6.B.2 條）。以上是休閒打球的重點整理，正式比賽以主辦單位採用的規則為準。</p>
+  </section>
+
+  <!-- ===== 酷澎分潤區塊 =====
+    到酷澎分潤後台產生 3 個商品連結，分別取代下面的 PASTE-COUPANG-LINK-1、2、3。
+    還沒換掉之前，這個區塊會自動隱藏，不會出現壞掉的連結。
+  -->
+  <section class="affiliate-block" id="coupang-gear" aria-labelledby="cp-title"><h2 id="cp-title">新手裝備</h2><p class="aff-disclosure"><strong>揭露：</strong>本區塊含酷澎分潤連結，透過連結購買，KokoroFlow 可能獲得分潤，不影響您購買的價格。以下連結不是 KokoroFlow 實際測試過的商品，價格與庫存以酷澎頁面為準。</p><p>球團有第一次來打的朋友時，準備這幾樣會比較方便。</p><div class="aff-grid"><a class="aff-card cp-link" href="PASTE-COUPANG-LINK-1" rel="nofollow sponsored noopener" target="_blank"><strong>入門球拍組</strong><span>兩支或四支一組、附球，適合先試打再決定要不要買自己的球拍。</span><span class="aff-cta">到酷澎看看 →</span></a><a class="aff-card cp-link" href="PASTE-COUPANG-LINK-2" rel="nofollow sponsored noopener" target="_blank"><strong>匹克球</strong><span>室內球和戶外球不同，購買前請看清楚商品說明。</span><span class="aff-cta">到酷澎看看 →</span></a><a class="aff-card cp-link" href="PASTE-COUPANG-LINK-3" rel="nofollow sponsored noopener" target="_blank"><strong>球拍握把布</strong><span>握把舊了或容易滑手時可以自己更換。</span><span class="aff-cta">到酷澎看看 →</span></a></div></section>
+  <script>(function(){var s=document.getElementById("coupang-gear");if(!s)return;var ls=s.querySelectorAll(".cp-link");for(var i=0;i<ls.length;i++){if(ls[i].getAttribute("href").indexOf("PASTE")===0)ls[i].remove();}if(!s.querySelectorAll(".cp-link").length)s.remove();})();</script>
+
+  <section class="section block geo-faq">
+    <h2>常見問題</h2>
+      <details><summary>8 個人打匹克球雙打輪轉，要排幾輪？</summary><p>8 人、2 個場地時，每輪所有人都上場；大約排 7 輪，每個人可以和大部分球友各搭檔一次。單打循環賽 8 人要 7 輪、共 28 場。</p></details><details><summary>匹克球循環賽總共要打幾場？</summary><p>N 支隊伍（或 N 位單打球員）全部互打一次，共 N ×（N − 1）÷ 2 場：4 隊 6 場、5 隊 10 場、6 隊 15 場、8 隊 28 場、10 隊 45 場。隊數是偶數要打 N − 1 輪，奇數要打 N 輪（每輪有一隊休息）。</p></details><details><summary>人數不是 4 的倍數怎麼辦？</summary><p>多出來的人輪流下場休息。系統會優先讓休息次數最少的人休息，也會避免同一個人連續兩輪都休息。</p></details><details><summary>匹克球的「廚房」是什麼？</summary><p>廚房是球網兩側各 7 英尺（約 2.13 公尺）的非截擊區。在廚房裡不能截擊（球落地前直接打），截擊時踩到廚房或廚房線也算失誤；不截擊的時候可以站在廚房裡。</p></details><details><summary>什麼是匹克球的雙彈跳規則？</summary><p>發球後，接發球方要等球落地彈起才能回擊，接著發球方也要等球落地才能回擊。雙方各讓球落地一次之後，才可以截擊。</p></details><details><summary>匹克球怎麼計分？</summary><p>傳統計分只有發球方能得分，一般打到 11 分、領先 2 分獲勝。雙打報分是三個數字：發球方分數、接發球方分數、發球員號碼，每局開始報「0－0－2」。也有球團採用每球得分制，不論誰發球，贏一球就得一分。</p></details><details><summary>名單會上傳到網路嗎？</summary><p>不會。名單和比分只留在您的瀏覽器裡；分享連結是把對戰表存在網址中，只有您自己傳出去的人看得到。</p></details>
+  </section>
+
+  <section class="section">
+    <p class="notice">怎麼確認資料沒有上傳：按 F12 打開瀏覽器開發者工具，切到「Network（網路）」分頁，再按「產生對戰表」並輸入比分。產生對戰表和更新排名時不會多出任何網路請求。網頁本身仍會載入一般的網站檔案和廣告。</p>
+  </section>
+</main>
+
+<footer class="site-footer"><div class="footer-inner"><span>© 2026 KokoroFlow · Independent buying guides &amp; free tools</span><div class="footer-links"><a href="https://www.kokoroflow.net/about.html">About</a> · <a href="https://www.kokoroflow.net/contact.html">Contact</a> · <a href="https://www.kokoroflow.net/privacy.html">Privacy</a></div></div></footer>
+<script>window.RR_TEXT = {"lang": "zh", "title": "匹克球循環賽對戰表", "round": "第", "roundSuffix": " 輪", "court": "場地", "vs": "對", "score": "比分", "sitOut": "本輪休息", "team": "隊伍", "player": "球員", "colP": "場數", "colW": "勝", "colL": "敗", "colPF": "得分", "colPA": "失分", "copied": "已複製！", "madeWith": "排表工具：", "needFour": "雙打換搭檔至少需要 4 位球員。", "needTwo": "請至少輸入 2 位球員或 2 支隊伍。", "phPlayers": "一行一個名字，例如：\n王大明\n李美玲\n陳阿雄\n林秀英", "phTeams": "一行一隊，例如：\n王大明 & 李美玲\n陳阿雄 & 林秀英", "labelPlayers": "球員名單", "labelTeams": "隊伍名單", "sample": {"mixer": "王大明\n李美玲\n陳阿雄\n林秀英\n張志強\n黃淑芬\n吳建國\n劉玉蘭\n蔡明哲", "fixed-doubles": "王大明 & 李美玲\n陳阿雄 & 林秀英\n張志強 & 黃淑芬\n吳建國 & 劉玉蘭\n蔡明哲 & 許麗華", "singles": "王大明\n李美玲\n陳阿雄\n林秀英\n張志強\n黃淑芬"},"summary":function(p,r,g,c){return p+" 位／隊 · 共 "+r+" 輪"+(g?" · "+g+" 場比賽":"")+" · "+c+" 個場地";}};</script>
+<script>(function () {
+  "use strict";
+  var T = window.RR_TEXT;
+  var $ = function (s) { return document.querySelector(s); };
+  var state = null;
+  var STORE = "kf-rr-" + T.lang;
+
+  function shuffle(a) {
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  function parseNames(text) {
+    var raw = text.split(/[\n,，、;；]+/).map(function (s) { return s.trim(); }).filter(Boolean);
+    var seen = {}, out = [];
+    raw.forEach(function (n) {
+      var k = n.toLowerCase();
+      if (seen[k]) { seen[k]++; out.push(n + " (" + seen[k] + ")"); } else { seen[k] = 1; out.push(n); }
+    });
+    return out;
+  }
+
+  // Circle method: returns list of rounds, each a list of [i, j] pairs (j may be -1 = bye)
+  function circle(n) {
+    var ids = [];
+    for (var i = 0; i < n; i++) ids.push(i);
+    if (n % 2) ids.push(-1);
+    var m = ids.length, rounds = [];
+    for (var r = 0; r < m - 1; r++) {
+      var pairs = [];
+      for (var k = 0; k < m / 2; k++) pairs.push([ids[k], ids[m - 1 - k]]);
+      rounds.push(pairs);
+      ids = [ids[0], ids[m - 1]].concat(ids.slice(1, m - 1));
+    }
+    return rounds;
+  }
+
+  function buildFixed(units, courts) {
+    var n = units.length, games = [], rounds = [];
+    circle(n).forEach(function (pairs) {
+      shuffle(pairs.filter(function (p) { return p[0] >= 0 && p[1] >= 0; })).forEach(function (g) { games.push(g); });
+    });
+    // pack games into time slots: up to `courts` games, no one plays twice in a slot
+    while (games.length) {
+      var used = {}, slot = [], rest = [];
+      games.forEach(function (g) {
+        if (slot.length < courts && !used[g[0]] && !used[g[1]]) { slot.push(g); used[g[0]] = used[g[1]] = 1; }
+        else rest.push(g);
+      });
+      games = rest;
+      var byes = [];
+      for (var u = 0; u < n; u++) if (!used[u]) byes.push(u);
+      rounds.push({ matches: slot.map(function (g, ci) { return { court: ci + 1, a: [g[0]], b: [g[1]], sa: "", sb: "" }; }), byes: byes });
+    }
+    return rounds;
+  }
+
+  function buildMixer(n, courts, numRounds) {
+    var k = Math.min(courts, Math.floor(n / 4));
+    var sit = [], lastSat = [], partner = [], opp = [];
+    for (var i = 0; i < n; i++) {
+      sit.push(0); lastSat.push(false);
+      partner.push(new Array(n).fill(0)); opp.push(new Array(n).fill(0));
+    }
+    var rounds = [];
+    for (var r = 0; r < numRounds; r++) {
+      var order = shuffle(Array.from({ length: n }, function (_, i) { return i; }));
+      // fewest sit-outs sit first; avoid sitting twice in a row
+      order.sort(function (a, b) {
+        return (sit[a] - sit[b]) || ((lastSat[a] ? 1 : 0) - (lastSat[b] ? 1 : 0));
+      });
+      var nSit = n - 4 * k;
+      var byes = order.slice(0, nSit), active = order.slice(nSit);
+      var best = null, bestCost = Infinity;
+      for (var t = 0; t < 400; t++) {
+        var p = shuffle(active.slice()), cost = 0;
+        for (var g = 0; g < k; g++) {
+          var a = p[4 * g], b = p[4 * g + 1], c = p[4 * g + 2], d = p[4 * g + 3];
+          cost += (partner[a][b] + partner[c][d]) * 10;
+          cost += opp[a][c] + opp[a][d] + opp[b][c] + opp[b][d];
+        }
+        if (cost < bestCost) { bestCost = cost; best = p; if (cost === 0) break; }
+      }
+      var matches = [];
+      for (var g2 = 0; g2 < k; g2++) {
+        var A = [best[4 * g2], best[4 * g2 + 1]], B = [best[4 * g2 + 2], best[4 * g2 + 3]];
+        partner[A[0]][A[1]]++; partner[A[1]][A[0]]++; partner[B[0]][B[1]]++; partner[B[1]][B[0]]++;
+        A.forEach(function (x) { B.forEach(function (y) { opp[x][y]++; opp[y][x]++; }); });
+        matches.push({ court: g2 + 1, a: A, b: B, sa: "", sb: "" });
+      }
+      for (var q = 0; q < n; q++) lastSat[q] = false;
+      byes.forEach(function (x) { sit[x]++; lastSat[x] = true; });
+      rounds.push({ matches: matches, byes: byes });
+    }
+    return rounds;
+  }
+
+  function nameOf(i) { return state.units[i]; }
+  function side(ids) { return ids.map(nameOf).join(" & "); }
+
+  function generate() {
+    var mode = $("#rr-mode").value;
+    var units = parseNames($("#rr-names").value);
+    var courts = Math.max(1, parseInt($("#rr-courts").value, 10) || 1);
+    var msg = $("#rr-msg");
+    msg.textContent = "";
+    if (mode === "mixer") {
+      if (units.length < 4) { msg.textContent = T.needFour; return; }
+      var nr = parseInt($("#rr-rounds").value, 10);
+      if (!nr || nr < 1) nr = Math.min(12, units.length - 1);
+      state = { mode: mode, units: units, courts: courts, rounds: [] };
+      state.rounds = buildMixer(units.length, courts, Math.min(nr, 30));
+    } else {
+      if (units.length < 2) { msg.textContent = T.needTwo; return; }
+      state = { mode: mode, units: units, courts: courts, rounds: [] };
+      state.rounds = buildFixed(units, courts);
+    }
+    save(); render();
+    $("#rr-output").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function standings() {
+    var rows = state.units.map(function (u, i) { return { i: i, name: u, p: 0, w: 0, l: 0, pf: 0, pa: 0 }; });
+    state.rounds.forEach(function (r) {
+      r.matches.forEach(function (m) {
+        var sa = parseInt(m.sa, 10), sb = parseInt(m.sb, 10);
+        if (isNaN(sa) || isNaN(sb)) return;
+        m.a.forEach(function (x) { var o = rows[x]; o.p++; o.pf += sa; o.pa += sb; if (sa > sb) o.w++; else if (sb > sa) o.l++; });
+        m.b.forEach(function (x) { var o = rows[x]; o.p++; o.pf += sb; o.pa += sa; if (sb > sa) o.w++; else if (sa > sb) o.l++; });
+      });
+    });
+    rows.sort(function (a, b) { return (b.w - a.w) || ((b.pf - b.pa) - (a.pf - a.pa)) || (b.pf - a.pf) || a.name.localeCompare(b.name); });
+    return rows;
+  }
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; });
+  }
+
+  function render() {
+    var out = $("#rr-output");
+    if (!state) { out.hidden = true; return; }
+    out.hidden = false;
+    var games = 0;
+    state.rounds.forEach(function (r) { games += r.matches.length; });
+    $("#rr-summary").textContent = T.summary(state.units.length, state.rounds.length, games, state.courts);
+    var html = "";
+    state.rounds.forEach(function (r, ri) {
+      html += '<section class="rr-round"><h3>' + esc(T.round) + " " + (ri + 1) + esc(T.roundSuffix || "") + "</h3>";
+      r.matches.forEach(function (m, mi) {
+        html += '<div class="rr-match"><span class="rr-court">' + esc(T.court) + " " + m.court + "</span>" +
+          '<span class="rr-side">' + esc(side(m.a)) + "</span>" +
+          '<input class="rr-score" inputmode="numeric" maxlength="2" aria-label="' + esc(T.score) + '" data-r="' + ri + '" data-m="' + mi + '" data-s="sa" value="' + esc(m.sa) + '">' +
+          '<span class="rr-vs">' + esc(T.vs) + "</span>" +
+          '<input class="rr-score" inputmode="numeric" maxlength="2" aria-label="' + esc(T.score) + '" data-r="' + ri + '" data-m="' + mi + '" data-s="sb" value="' + esc(m.sb) + '">' +
+          '<span class="rr-side">' + esc(side(m.b)) + "</span></div>";
+      });
+      if (r.byes.length) html += '<p class="rr-bye">' + esc(T.sitOut) + ": " + esc(r.byes.map(nameOf).join(", ")) + "</p>";
+      html += "</section>";
+    });
+    $("#rr-rounds-out").innerHTML = html;
+    renderTable();
+  }
+
+  function renderTable() {
+    var rows = standings();
+    var h = "<thead><tr><th>#</th><th>" + esc(state.mode === "fixed-doubles" ? T.team : T.player) + "</th><th>" + T.colP + "</th><th>" + T.colW + "</th><th>" + T.colL + "</th><th>" + T.colPF + "</th><th>" + T.colPA + "</th><th>+/-</th></tr></thead><tbody>";
+    rows.forEach(function (o, k) {
+      var d = o.pf - o.pa;
+      h += "<tr><td>" + (k + 1) + "</td><td>" + esc(o.name) + "</td><td>" + o.p + "</td><td>" + o.w + "</td><td>" + o.l + "</td><td>" + o.pf + "</td><td>" + o.pa + "</td><td>" + (d > 0 ? "+" : "") + d + "</td></tr>";
+    });
+    $("#rr-table").innerHTML = h + "</tbody>";
+  }
+
+  function asText() {
+    var lines = [T.title, T.summary(state.units.length, state.rounds.length, 0, state.courts).split("·")[0].trim(), ""];
+    state.rounds.forEach(function (r, ri) {
+      lines.push("【" + T.round + " " + (ri + 1) + (T.roundSuffix || "") + "】");
+      r.matches.forEach(function (m) {
+        var sc = (m.sa !== "" && m.sb !== "") ? "  " + m.sa + "-" + m.sb : "";
+        lines.push(T.court + " " + m.court + ": " + side(m.a) + " " + T.vs + " " + side(m.b) + sc);
+      });
+      if (r.byes.length) lines.push(T.sitOut + ": " + r.byes.map(nameOf).join(", "));
+      lines.push("");
+    });
+    lines.push(T.madeWith + " kokoroflow.net");
+    return lines.join("\n");
+  }
+
+  function flash(el, txt) {
+    var old = el.textContent; el.textContent = txt;
+    setTimeout(function () { el.textContent = old; }, 1600);
+  }
+
+  function copy(text, btn) {
+    var done = function () { flash(btn, T.copied); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  }
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  function encodeState() {
+    var compact = { v: 1, mo: state.mode, u: state.units, c: state.courts,
+      r: state.rounds.map(function (r) { return [r.matches.map(function (m) { return [m.court, m.a, m.b, m.sa, m.sb]; }), r.byes]; }) };
+    return btoa(unescape(encodeURIComponent(JSON.stringify(compact))));
+  }
+  function decodeState(s) {
+    var o = JSON.parse(decodeURIComponent(escape(atob(s))));
+    return { mode: o.mo, units: o.u, courts: o.c,
+      rounds: o.r.map(function (r) { return { matches: r[0].map(function (m) { return { court: m[0], a: m[1], b: m[2], sa: m[3], sb: m[4] }; }), byes: r[1] }; }) };
+  }
+
+  function save() { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) {} }
+  function load() {
+    try {
+      if (location.hash.indexOf("#s=") === 0) return decodeState(location.hash.slice(3));
+    } catch (e) {}
+    try { var s = localStorage.getItem(STORE); if (s) return JSON.parse(s); } catch (e) {}
+    return null;
+  }
+
+  function syncMode() {
+    var mode = $("#rr-mode").value;
+    $("#rr-rounds-wrap").hidden = mode !== "mixer";
+    $("#rr-names").placeholder = mode === "fixed-doubles" ? T.phTeams : T.phPlayers;
+    $("#rr-names-label").textContent = mode === "fixed-doubles" ? T.labelTeams : T.labelPlayers;
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    $("#rr-mode").addEventListener("change", syncMode);
+    $("#rr-generate").addEventListener("click", generate);
+    $("#rr-sample").addEventListener("click", function () { $("#rr-names").value = T.sample[$("#rr-mode").value]; });
+    $("#rr-rounds-out").addEventListener("input", function (e) {
+      var el = e.target;
+      if (!el.classList.contains("rr-score")) return;
+      el.value = el.value.replace(/\D/g, "");
+      state.rounds[+el.dataset.r].matches[+el.dataset.m][el.dataset.s] = el.value;
+      save(); renderTable();
+    });
+    $("#rr-print").addEventListener("click", function () { window.print(); });
+    $("#rr-copy").addEventListener("click", function () { copy(asText(), this); });
+    $("#rr-share").addEventListener("click", function () {
+      var url = location.href.split("#")[0] + "#s=" + encodeState();
+      copy(url, this);
+    });
+    $("#rr-reset").addEventListener("click", function () {
+      if (!state) return;
+      state.rounds.forEach(function (r) { r.matches.forEach(function (m) { m.sa = ""; m.sb = ""; }); });
+      save(); render();
+    });
+    state = load();
+    if (state) {
+      $("#rr-mode").value = state.mode;
+      $("#rr-courts").value = state.courts;
+      $("#rr-names").value = state.mode === "fixed-doubles" || state.mode === "singles" || state.mode === "mixer" ? state.units.join("\n") : "";
+    }
+    syncMode(); render();
+  });
+})();
+</script>
+</body></html>

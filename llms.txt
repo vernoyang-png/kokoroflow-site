@@ -43,6 +43,7 @@ File tools (PDF, images, bookmarks, folders) process files locally on the device
 - [Printer Offline Troubleshooter](https://www.kokoroflow.net/Tools/printer-offline-troubleshooter.html): Interactive checklist for printers showing "offline": pick brand, connection (Wi-Fi, USB, Ethernet), device (Windows, Mac, iPhone/iPad, Chromebook) and when it started; steps are ordered from simplest to last resort, with sources from Microsoft, Apple and HP.
 - [JSON Formatter & Merger](https://www.kokoroflow.net/Tools/json-formatter-merger.html): Free JSON formatter, validator and minifier with deep merge of two objects. No upload, no account – private, runs entirely in your browser.
 - [Sudoku Generator & Printable PDF Maker](https://www.kokoroflow.net/sudoku-generator.html): Free sudoku generator: printable puzzles with exactly one solution, easy to hard or mixed, large print, answer keys, PDF in Letter, 6×9 or A4. No upload, no account – private, browser-only.
+- [Pickleball Round Robin Generator](https://www.kokoroflow.net/Tools/pickleball-round-robin.html): Free pickleball round robin generator: rotating-partner doubles, fixed teams or singles for any number of players and courts, with even sit-outs, score entry and standings. No upload, no account – private, in your browser.
 
 ## 中文工具（繁體中文）
 
@@ -51,6 +52,7 @@ File tools (PDF, images, bookmarks, folders) process files locally on the device
 - [定存利息試算器](https://www.kokoroflow.net/taiwan-deposit-calculator.html): 免費定存利息試算器：支援整存整付與零存整付，輸入本金、年利率、期間即可估算到期本息。免上傳、免帳號，私人資料只在瀏覽器運算。
 - [台灣房貸試算器](https://www.kokoroflow.net/taiwan-mortgage-calculator.html): 免費台灣房貸試算器：支援寬限期兩段式還款，適合新青安等貸款評估每月還款。免上傳、免帳號，私人資料只在瀏覽器運算。
 - [台灣實領薪水計算器](https://www.kokoroflow.net/taiwan-salary-calculator.html): 免費台灣實領薪水計算器：輸入月薪估算扣除勞保、健保、所得稅代扣後的實領金額。免上傳、免帳號，私人資料只在瀏覽器運算。
+- [匹克球循環賽／輪轉配對產生器](https://www.kokoroflow.net/Tools/pickleball-round-robin-zh.html): 免費匹克球循環賽與雙打換搭檔對戰表：輸入名單與場地數，平均輪流休息，可記比分、看排名、複製到 LINE，並附 USA Pickleball 基本規則整理。免上傳、免帳號，私人資料只在瀏覽器運算。
 
 ## Optional
 
