@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="en-US">
 <head>
-<meta name="robots" content="noindex, follow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Move cPanel email to Microsoft 365 | KokoroFlow</title>
@@ -195,12 +194,11 @@ details p{margin:7px 0 4px;color:var(--muted)}
         <p class="lead">KokoroFlow has not ordered from these sellers. Each summary below describes the seller’s public Fiverr listing as checked on December 6, 2026. It is not a review of their work.</p>
         <p class="disclosure" data-affiliate-disclosure hidden><strong>Sponsored links.</strong> KokoroFlow may earn a commission from Fiverr if you buy through a button marked “Sponsored link.” The price you pay is the same.</p>
         <div class="shopcards">
-          <!-- After Fiverr Affiliates approval: put your affiliate deep link for each listing in data-affiliate-url, then remove the noindex meta tag and add this page to sitemap.xml. The disclosure and "Sponsored link" labels appear automatically. -->
           <article class="card">
-            <p class="vendor">Kashif Nadeem</p>
-            <h3>Microsoft 365 setup and migration</h3>
-            <p>The listing describes destination setup, user mapping, DNS cutover and validation. Ask which tasks and mailbox sizes your package covers.</p>
-            <a class="button" href="https://www.fiverr.com/kashif86/assist-with-office365-setup-migrations-and-management" data-affiliate-url="" id="mail-kashif86" target="_blank" rel="noopener" aria-label="View Kashif Nadeem on Fiverr (opens in a new tab)">View on Fiverr <span aria-hidden="true">↗</span></a>
+            <p class="vendor">Nouman__</p>
+            <h3>Email migration to Microsoft 365</h3>
+            <p>Nouman offers migrations to Microsoft 365 and Google Workspace. For cPanel, ask for a quote by mailbox size and confirm who handles DNS changes and the final sync.</p>
+            <a class="button" href="https://www.fiverr.com/nouman__/setup-and-migrate-your-email-to-google-g-suite-or-office-365" data-affiliate-url="https://go.fiverr.com/visit/?bta=1171690&amp;brand=fiverrmarketplace&amp;landingPage=https%253A%252F%252Fwww.fiverr.com%252Fnouman__%252Fsetup-and-migrate-your-email-to-google-g-suite-or-office-365" id="mail-nouman" target="_blank" rel="noopener" aria-label="View Nouman__ on Fiverr (opens in a new tab)">View on Fiverr <span aria-hidden="true">↗</span></a>
             <small class="link-note" hidden>Sponsored link</small>
           </article>
           <article class="card">
@@ -250,7 +248,7 @@ details p{margin:7px 0 4px;color:var(--muted)}
       const target = new URL(url);
       if (target.protocol !== 'https:' || target.username || target.password) continue;
       link.href = target.href;
-      link.rel = 'sponsored noopener';
+      link.rel = 'nofollow sponsored noopener';
       link.closest('.card').querySelector('.link-note').hidden = false;
       enabledLinks += 1;
     } catch {

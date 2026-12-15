@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="en-US">
 <head>
-<meta name="robots" content="noindex, follow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shopify Merchant Center Suspended? What to Fix | KokoroFlow</title>
@@ -195,12 +194,11 @@ details p{margin:7px 0 4px;color:var(--muted)}
         <p class="lead">KokoroFlow has not ordered from these sellers. Each summary below describes the seller’s public Fiverr listing as checked on December 6, 2026. It is not a review of their work.</p>
         <p class="disclosure" data-affiliate-disclosure hidden><strong>Sponsored links.</strong> KokoroFlow may earn a commission from Fiverr if you buy through a button marked “Sponsored link.” The price you pay is the same.</p>
         <div class="shopcards">
-          <!-- After Fiverr Affiliates approval: put your affiliate deep link for each listing in data-affiliate-url, then remove the noindex meta tag and add this page to sitemap.xml. The disclosure and "Sponsored link" labels appear automatically. -->
           <article class="card">
             <p class="vendor">DigitalHub92</p>
             <h3>Suspension and misrepresentation support</h3>
             <p>Ask whether the package includes a written audit of your Shopify store, product data and business information, and who implements the fixes.</p>
-            <a class="button" href="https://www.fiverr.com/digitalhub92/fix-google-merchant-center-suspension-and-misrepresentation" data-affiliate-url="" id="merchant-digitalhub92" target="_blank" rel="noopener" aria-label="View DigitalHub92 on Fiverr (opens in a new tab)">View on Fiverr <span aria-hidden="true">↗</span></a>
+            <a class="button" href="https://www.fiverr.com/digitalhub92/fix-google-merchant-center-suspension-and-misrepresentation" data-affiliate-url="https://go.fiverr.com/visit/?bta=1171690&amp;brand=fiverrmarketplace&amp;landingPage=https%253A%252F%252Fwww.fiverr.com%252Fdigitalhub92%252Ffix-google-merchant-center-suspension-and-misrepresentation" id="merchant-digitalhub92" target="_blank" rel="noopener" aria-label="View DigitalHub92 on Fiverr (opens in a new tab)">View on Fiverr <span aria-hidden="true">↗</span></a>
             <small class="link-note" hidden>Sponsored link</small>
           </article>
           <article class="card">
@@ -250,7 +248,7 @@ details p{margin:7px 0 4px;color:var(--muted)}
       const target = new URL(url);
       if (target.protocol !== 'https:' || target.username || target.password) continue;
       link.href = target.href;
-      link.rel = 'sponsored noopener';
+      link.rel = 'nofollow sponsored noopener';
       link.closest('.card').querySelector('.link-note').hidden = false;
       enabledLinks += 1;
     } catch {
