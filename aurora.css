@@ -164,14 +164,21 @@ html body > header:first-of-type {
 :where(img.brand-logo) {
   display: block;
   width: auto;
-  height: 40px;
-  max-width: 164px;
+  height: 42px;
+  max-width: 184px;
   object-fit: contain;
-  border-radius: 6px;
 }
-.brand-logo,
 .brand img {
-  mix-blend-mode: multiply; /* blends the logo's white box into the aurora */
+  display: block;
+  width: auto;
+  height: 36px;
+  object-fit: contain;
+}
+.nav-links a.lang-link {
+  font-weight: 600;
+  color: var(--au-violet-deep);
+  background: rgba(239, 237, 255, .92);
+  border: 1px solid rgba(79, 70, 200, .24);
 }
 .nav-links a:hover,
 .nav-links a[aria-current="page"],
