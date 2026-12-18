@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /CLAUDE.md
+Disallow: /AGENTS.md
+Disallow: /GEMINI.md
+Disallow: /.claude/
 
 Sitemap: https://www.kokoroflow.net/sitemap.xml
