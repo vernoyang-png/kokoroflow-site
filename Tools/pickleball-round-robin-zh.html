@@ -89,7 +89,20 @@
 <style id="page-updated-style">.page-updated{max-width:1100px;margin:0 auto 12px;padding:0 20px;box-sizing:border-box;font-size:.8rem;color:var(--muted,#666)}</style><link rel="stylesheet" href="../aurora.css"><style id="aff-style">.affiliate-block{width:100%;margin:20px auto;padding:20px 24px;border:1px solid var(--line,#ddd);border-radius:12px;background:var(--surface,#fff);box-sizing:border-box}.affiliate-block h2{margin:0 0 8px}.aff-disclosure{font-size:.85rem;color:var(--muted,#555);margin:0 0 12px;padding:8px 12px;background:rgba(0,0,0,.04);border-radius:8px}.aff-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:12px}.aff-card{display:block;padding:14px;border:1px solid var(--line,#ddd);border-radius:10px;text-decoration:none;color:inherit}.aff-card strong{display:block;margin-bottom:4px}.aff-card span{display:block;font-size:.88rem;color:var(--muted,#555)}.aff-card .aff-cta{margin-top:10px;font-weight:700;color:var(--accent,#2f6f62)}</style>
 </head><body>
 <a class="skip-link" href="#main">跳到主要內容</a>
-<header class="site-header"><nav class="nav" aria-label="Primary"><a class="brand" href="https://www.kokoroflow.net/"><img class="brand-logo" src="../kokoroflow-logo-header.png" alt="KokoroFlow"></a><div class="nav-links"><a href="https://www.kokoroflow.net/Tools/pickleball-round-robin.html" class="lang-switch">English</a><a href="https://www.kokoroflow.net/free-tools-zh.html" aria-current="page">中文工具箱</a><a href="https://www.kokoroflow.net/7tools.html">All Tools</a></div></nav></header>
+<header class="site-header kf-site-header">
+    <nav class="nav kf-nav" aria-label="主要導覽">
+      <a class="brand" href="https://www.kokoroflow.net/index-zh.html"><img class="brand-logo" src="../kokoroflow-logo-header.png" alt="KokoroFlow" width="156" height="44"></a>
+      <button type="button" class="nav-toggle kf-nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="開關選單"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>選單</span></button>
+      <div class="nav-links" id="primary-nav">
+        <a href="https://www.kokoroflow.net/index-zh.html">首頁</a>
+        <a href="https://www.kokoroflow.net/free-tools-zh.html">工具</a>
+        <a href="https://www.kokoroflow.net/guides.html">指南</a>
+        <a href="https://www.kokoroflow.net/about-zh.html">關於</a>
+        <a href="https://www.kokoroflow.net/contact-zh.html">聯絡</a>
+        <a class="lang-link" href="https://www.kokoroflow.net/Tools/pickleball-round-robin.html" lang="en">English</a>
+      </div>
+    </nav>
+  </header>
 
 <main id="main">
   <div class="page-hero">
@@ -462,4 +475,5 @@
   });
 })();
 </script>
+<script>(function(){var t=document.getElementById('nav-toggle'),n=document.getElementById('primary-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('is-open');t.setAttribute('aria-expanded',o?'true':'false')});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('is-open')){n.classList.remove('is-open');t.setAttribute('aria-expanded','false');t.focus()}})})();</script>
 </body></html>

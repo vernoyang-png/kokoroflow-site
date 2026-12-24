@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+  <meta name="theme-color" content="#f7f7ff">
+  <title>My Digital Legacy Organizer – Free Printable Family Guide | KokoroFlow</title>
+  <meta name="description" content="Free digital legacy organizer: list your accounts, devices, subscriptions and documents so family can find what matters. Large, easy-to-read form. Runs in your browser, nothing uploaded. Print or save a PDF.">
+  <link rel="canonical" href="https://www.kokoroflow.net/Tools/digital-legacy-organizer.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon-180.png">
+  <meta property="og:type" content="website"><meta property="og:site_name" content="KokoroFlow"><meta property="og:title" content="My Digital Legacy Organizer – Free Printable Family Guide | KokoroFlow"><meta property="og:description" content="List your accounts, devices, subscriptions and documents so family can find what matters. Runs in your browser, nothing uploaded."><meta property="og:url" content="https://www.kokoroflow.net/Tools/digital-legacy-organizer.html"><meta property="og:image" content="https://www.kokoroflow.net/kokoroflow-logo.jpg"><meta property="og:locale" content="en_US"><meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="../flow-palette.css">
+  <style>
+    /* Same tokens and header/footer as the homepage (index.html). aurora.css, loaded last, maps them to the Light Aurora colors. */
+    :root{--kf-paper:#fbfaf4;--kf-white:#fff;--kf-ink:#15332e;--kf-muted:#3f5550;--kf-green:#1d705f;--kf-green-dark:#155a4c;--kf-mint:#cbeadd;--kf-mint-soft:#edf8f2;--kf-coral-text:#b4472f;--kf-line:#d8e6de;--kf-shadow:0 1px 2px rgba(24,74,62,.06),0 10px 30px rgba(24,74,62,.07);--kf-radius:16px;--kf-wrap:1120px;--kf-head:"Lexend",Inter,system-ui,-apple-system,"Segoe UI",sans-serif;--kf-body:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--warn-bg:#fff4e0;--warn-text:#4d3814}
+    html{font-size:112.5%}html.text-xl{font-size:131.25%}
+    *{box-sizing:border-box}[hidden]{display:none!important}
+    body{margin:0;min-height:100vh;font-family:var(--kf-body);font-size:1rem;line-height:1.7;color:var(--kf-ink);background:var(--kf-paper);text-size-adjust:100%}
+    a{color:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--kf-green);outline-offset:3px;border-radius:8px}
+    h1,h2,h3{font-family:var(--kf-head);margin:0;letter-spacing:-.01em}p{margin:0}
+    .kf-wrap{max-width:var(--kf-wrap);margin:0 auto;padding:0 24px}
+    .kf-icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .skip-link{position:absolute;left:16px;top:-60px;z-index:50;background:var(--kf-ink);color:#fff;padding:10px 14px;border-radius:8px;transition:top .2s}.skip-link:focus{top:16px}
+    .site-header{position:sticky;top:0;z-index:30;border-bottom:1px solid var(--kf-line);font-size:16px}
+    .nav{max-width:var(--kf-wrap);margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px 20px;flex-wrap:wrap}
+    .brand{display:inline-flex;align-items:center;text-decoration:none}.brand-logo{width:auto;height:42px;max-width:184px;display:block;object-fit:contain}
+    .nav-toggle{display:none;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;padding:8px 12px;border-radius:999px;border:1px solid var(--kf-line);background:rgba(255,255,255,.86)!important;color:var(--kf-ink)!important;box-shadow:none!important;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+    .nav-links{display:flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end}.nav-links a{min-height:44px;display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:500}
+    .kf-eyebrow{display:inline-flex;margin-bottom:14px;color:var(--kf-coral-text);font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+    .kf-hero{padding:56px 0 28px}.kf-hero h1{font-size:clamp(2rem,5.2vw,3.35rem);line-height:1.08;font-weight:700;margin-bottom:18px;max-width:820px}.kf-lead{max-width:760px;color:var(--kf-muted);font-size:1.1rem}
+    .kf-checks{display:flex;flex-wrap:wrap;gap:8px 22px;margin:22px 0 0;padding:0;list-style:none;color:var(--kf-muted);font-size:.9rem}.kf-checks li{display:inline-flex;align-items:center;gap:8px}.kf-checks .kf-icon{width:18px;height:18px;color:var(--kf-green)}
+    .page-updated{margin-top:14px;font-size:.8rem;color:var(--kf-muted)}
+    .text-size{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:20px;font-weight:600}
+    .kf-btn{min-height:52px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:999px;font:inherit;font-weight:700;font-size:1rem;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:background-color .2s,border-color .2s,color .2s,box-shadow .2s}
+    .kf-btn-primary{background:var(--kf-green);color:#fff;box-shadow:0 6px 18px rgba(29,112,95,.25)}.kf-btn-primary:hover{background:var(--kf-green-dark)}
+    .kf-btn-ghost{background:var(--kf-white);color:var(--kf-ink);border-color:var(--kf-line)}.kf-btn-ghost:hover{border-color:var(--kf-green);color:var(--kf-green)}
+    .kf-btn-ghost.secondary[aria-pressed="true"]{border:2px solid var(--kf-green)!important;color:var(--kf-green)!important;background:var(--kf-mint-soft)!important}
+    .kf-btn:disabled{opacity:.45;cursor:default}
+    .textlink{min-height:44px;padding:6px 4px;background:none!important;border:0;box-shadow:none!important;color:var(--kf-ink)!important;font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+    .kf-card{padding:28px;background:var(--kf-white);border:1px solid var(--kf-line);border-radius:var(--kf-radius);box-shadow:var(--kf-shadow)}
+    .tool{scroll-margin-top:96px}
+    .organizer{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;align-items:start}
+    .progress-row{display:flex;justify-content:space-between;gap:10px;font-weight:700}
+    progress{width:100%;height:12px;margin:8px 0 16px;accent-color:var(--kf-green)}
+    .steps{display:grid;gap:4px}.steps button.step{display:flex;align-items:flex-start;gap:10px;width:100%;min-height:48px;padding:10px 12px;border-radius:10px;background:none!important;border:0;box-shadow:none!important;color:var(--kf-ink)!important;font:inherit;font-weight:500;text-align:left;cursor:pointer;filter:none!important}.steps button.step:hover{background:var(--kf-mint-soft)!important}.steps button.step.active{background:var(--kf-mint-soft)!important;font-weight:700}.steps .num{min-width:30px;color:var(--kf-muted);font-size:.85rem;font-weight:700;line-height:1.9}
+    #section-select{display:none}
+    .panel-head h2{font-size:1.8rem;margin-bottom:8px}#panel-title:focus{outline:none}.panel-head p{color:var(--kf-muted)}
+    fieldset{margin:20px 0;padding:0;border:0;min-width:0;display:grid;gap:18px}
+    label{display:block;font-weight:700;font-size:1rem}
+    input,textarea,select{display:block;width:100%;min-height:54px;margin-top:8px;padding:12px 14px;border:2px solid #8f8ab8;border-radius:10px;background:#fff;color:var(--kf-ink);font:inherit;font-weight:400}
+    textarea{min-height:130px;resize:vertical}input::placeholder,textarea::placeholder{color:#6b6987}
+    input:focus,textarea:focus,select:focus{outline:3px solid var(--kf-mint);border-color:var(--kf-green)}
+    .entry-bar{display:flex;justify-content:space-between;align-items:center;margin-top:24px;padding-top:16px;border-top:1px dashed var(--kf-line);font-weight:700;font-size:1.05rem}
+    .notice{margin-top:22px;padding:16px 18px;border-radius:12px;background:var(--warn-bg);color:var(--warn-text);border:1px solid #f0d9a8}
+    .panel-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:24px;padding-top:20px;border-top:1px solid var(--kf-line)}
+    .tool-foot{margin-top:26px;padding-top:22px;border-top:1px solid var(--kf-line)}.tool-foot h3{font-size:1.2rem;margin-bottom:6px}.tool-foot p{color:var(--kf-muted);margin-bottom:14px}
+    .btn-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .status-msg{min-height:1.6em;margin-top:12px;color:var(--kf-green);font-weight:700}
+    dialog{width:min(94%,720px);max-height:90vh;padding:28px;border:1px solid var(--kf-line);border-radius:var(--kf-radius);background:#fff;color:var(--kf-ink)}dialog::backdrop{background:rgba(29,27,58,.55)}
+    .dialog-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}.dialog-head h2{font-size:1.5rem}
+    #review{overflow-wrap:anywhere;white-space:pre-wrap}#review h3{margin:24px 0 8px;font-size:1.2rem}#review b{display:block;font-size:.9rem;color:var(--kf-muted)}#review p{margin:0 0 10px}
+    .kf-section{padding:44px 0 0}.kf-section-head{max-width:760px;margin-bottom:22px}.kf-section-head h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.25;font-weight:600}
+    .guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.guide-stack{display:grid;gap:20px}
+    .kf-card h2{font-size:1.3rem;margin-bottom:12px}.kf-card p,.kf-card li{color:var(--kf-muted)}.kf-card p+p{margin-top:10px}.kf-card ul,.kf-card ol{margin:0;padding-left:24px}.kf-card li+li{margin-top:10px}
+    .source-note{margin-top:14px;font-size:.85rem}
+    .kf-faq{display:grid;gap:12px;max-width:880px}.kf-faq details{padding:18px 22px;border-radius:14px;border:1px solid var(--kf-line);background:var(--kf-white);box-shadow:var(--kf-shadow)}.kf-faq summary{cursor:pointer;font-family:var(--kf-head);font-weight:600;font-size:1.05rem;color:var(--kf-ink)}.kf-faq details p{margin-top:10px;color:var(--kf-muted)}
+    .related-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.related-links a{min-height:48px;display:inline-flex;align-items:center;padding:8px 16px;border:1px solid var(--kf-line);border-radius:999px;background:var(--kf-white);text-decoration:none;font-weight:600}
+    .site-footer{margin-top:56px;border-top:1px solid var(--kf-line);background:var(--kf-white);font-size:16px}.footer-inner{max-width:var(--kf-wrap);margin:0 auto;padding:30px 24px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--kf-muted);font-size:14px}.footer-links{display:flex;gap:4px 16px;flex-wrap:wrap}.footer-links a{text-decoration:none;min-height:32px;display:inline-flex;align-items:center}.footer-links a:hover{color:var(--kf-ink);text-decoration:underline;text-underline-offset:3px}
+    #paper{display:none}
+    @media(max-width:900px){.organizer{grid-template-columns:1fr}.steps{display:none}#section-select{display:block;margin-bottom:8px}}
+    @media(max-width:760px){.nav{padding:10px 16px}.nav-toggle{display:inline-flex}.nav-links{display:none;width:100%;flex-direction:column;align-items:stretch;gap:4px;padding:10px;margin-top:6px;border-radius:14px;border:1px solid var(--kf-line);background:rgba(255,255,255,.92);box-shadow:var(--kf-shadow)}.nav-links.is-open{display:flex}.nav-links a{justify-content:flex-start;width:100%}.kf-wrap{padding:0 16px}.kf-hero{padding:36px 0 20px}.kf-card{padding:20px}.guide-grid,.btn-grid{grid-template-columns:1fr}.panel-foot .kf-btn{flex:1 1 100%}.footer-inner{padding:28px 16px}dialog{padding:18px}}
+    @page{size:letter;margin:0}
+    @media print{body>*{display:none!important}body{background:#fff}#paper{display:block!important}#paper img{display:block;width:100%;break-after:page}#paper img:last-child{break-after:auto}}
+  </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"My Digital Legacy Organizer – KokoroFlow","url":"https://www.kokoroflow.net/Tools/digital-legacy-organizer.html","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free digital legacy organizer with a large, easy-to-read form. List accounts, devices, subscriptions, documents and contacts, then print or save a Letter-size PDF for your family. Nothing is uploaded.","featureList":["13 optional sections, from email accounts to a message to family","Large text with an Extra large option","Print or save a Letter-size PDF, or print a blank form to fill in by hand","Save your progress to a file on your own device and open it later","No ads, analytics or third-party scripts on this page","The page is blocked from sending your entries anywhere"],"publisher":{"@type":"Organization","@id":"https://www.kokoroflow.net/#organization","name":"KokoroFlow","url":"https://www.kokoroflow.net/"},"dateModified":"2026-12-24"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Is this organizer a will?","acceptedAnswer":{"@type":"Answer","text":"No. It is a list that helps your family find things. It does not give anyone legal authority or account access. For legal questions, talk to an estate attorney in your state."}},{"@type":"Question","name":"Should I write my passwords in it?","acceptedAnswer":{"@type":"Answer","text":"No. Leave out passwords, PINs, recovery codes, seed phrases, full account numbers and card details. Use the account provider's own legacy tools or a password manager's emergency access feature instead."}},{"@type":"Question","name":"Where are my entries stored?","acceptedAnswer":{"@type":"Answer","text":"Only in this browser tab while it is open. The page does not upload or save entries. Print it, save the PDF, or save your progress to a file before you close or refresh the page."}},{"@type":"Question","name":"Is the PDF protected?","acceptedAnswer":{"@type":"Answer","text":"No. The PDF and the progress file are not encrypted. Store them somewhere secure, such as with your estate documents, and tell a trusted person where they are."}},{"@type":"Question","name":"I prefer paper. Can I fill it in by hand?","acceptedAnswer":{"@type":"Answer","text":"Yes. Use Print a blank form to get a Letter-size form with every section and empty lines to write on."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","inLanguage":"en","name":"How to make a digital legacy guide for your family","totalTime":"PT30M","estimatedCost":{"@type":"MonetaryAmount","currency":"USD","value":"0"},"step":[{"@type":"HowToStep","position":1,"name":"Fill in the sections you need","text":"Work through the sections you need. Every section is optional."},{"@type":"HowToStep","position":2,"name":"Leave out secrets","text":"Do not enter passwords, PINs, recovery codes, seed phrases, full account numbers or card details."},{"@type":"HowToStep","position":3,"name":"Review, then print or save","text":"Click Review and print, check the summary, then print it or save the PDF."},{"@type":"HowToStep","position":4,"name":"Store it and tell someone","text":"Keep it somewhere secure and tell a trusted person where to find it. Review it every six months."}]}</script>
+<link rel="stylesheet" href="../aurora.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header kf-site-header">
+    <nav class="nav kf-nav" aria-label="Main navigation">
+      <a class="brand" href="https://www.kokoroflow.net/"><img class="brand-logo" src="../kokoroflow-logo-header.png" alt="KokoroFlow" width="156" height="44"></a>
+      <button type="button" class="nav-toggle kf-nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+      <div class="nav-links" id="primary-nav">
+        <a href="https://www.kokoroflow.net/7tools.html">Tools</a>
+        <a href="https://www.kokoroflow.net/Evaluation/index.html">Guides</a>
+        <a href="https://www.kokoroflow.net/about.html">About</a>
+        <a href="https://www.kokoroflow.net/contact.html">Contact</a>
+        <a href="https://www.kokoroflow.net/privacy.html">Privacy</a>
+        <a class="lang-link" href="https://www.kokoroflow.net/free-tools-zh.html" lang="zh-Hant">中文</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="kf-hero"><div class="kf-wrap">
+      <p class="kf-eyebrow">Free family organizer · No sign-up</p>
+      <h1>My Digital Legacy Organizer</h1>
+      <p class="kf-lead">Write down your online accounts, devices, bills and important papers in one place, so your family knows where to look. Go at your own pace, then print it or save it as a PDF.</p>
+      <ul class="kf-checks">
+        <li><svg class="kf-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Nothing is uploaded</li>
+        <li><svg class="kf-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Free, no account needed</li>
+        <li><svg class="kf-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Large, easy-to-read form</li>
+        <li><svg class="kf-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Print a blank form to fill in by hand</li>
+      </ul>
+      <div class="text-size" role="group" aria-label="Text size"><span>Text size:</span><button type="button" class="kf-btn kf-btn-ghost secondary" id="size-large" aria-pressed="true" onclick="setSize(false)">Large</button><button type="button" class="kf-btn kf-btn-ghost secondary" id="size-xl" aria-pressed="false" onclick="setSize(true)">Extra large</button></div>
+      <p class="page-updated">Last updated: December 2026</p>
+    </div></section>
+
+    <div class="kf-wrap">
+      <section class="kf-card tool" aria-labelledby="panel-title">
+        <div class="organizer">
+          <aside aria-label="Sections">
+            <div class="progress-row"><span>Sections filled</span><span id="count"></span></div>
+            <progress id="progress" value="0" aria-label="Sections filled"></progress>
+            <label for="section-select">Go to a section</label>
+            <select id="section-select" onchange="go(+this.value)"></select>
+            <div class="steps" id="steps"></div>
+          </aside>
+          <div>
+            <div class="panel-head"><p class="kf-eyebrow" id="step"></p><h2 id="panel-title" tabindex="-1"></h2><p id="help"></p></div>
+            <div id="fields"></div>
+            <div id="extra"></div>
+            <div class="notice"><b>Your entries stay on this device.</b> This page does not upload or keep what you type. Before you close or refresh the page, print it, save the PDF, or save your progress to a file. Please do not write passwords, PINs, recovery codes, full account numbers or card numbers.</div>
+            <div class="panel-foot"><button type="button" class="kf-btn kf-btn-ghost secondary" id="back" onclick="go(index-1)">← Back</button><button type="button" class="kf-btn kf-btn-primary" id="next" onclick="index===LAST?preview():go(index+1)"></button></div>
+          </div>
+        </div>
+        <div class="tool-foot">
+          <h3>When you are ready</h3>
+          <p>Every section is optional. Review your copy every six months, or after a big change such as a new phone or a new bank.</p>
+          <div class="btn-grid">
+            <button type="button" class="kf-btn kf-btn-primary" onclick="preview()">Review and print</button>
+            <button type="button" class="kf-btn kf-btn-ghost secondary" onclick="output(true,true)">Print a blank form</button>
+            <button type="button" class="kf-btn kf-btn-ghost secondary" onclick="saveDraft()">Save my progress to a file</button>
+            <button type="button" class="kf-btn kf-btn-ghost secondary" onclick="document.getElementById('draft-file').click()">Open a saved progress file</button>
+          </div>
+          <input type="file" id="draft-file" accept=".json,application/json" hidden onchange="openDraft(this)">
+          <p class="status-msg" id="status-msg" role="status" aria-live="polite"></p>
+          <button type="button" class="textlink" onclick="resetAll()">Clear everything on this page</button>
+        </div>
+        <noscript><p class="notice">This organizer needs JavaScript, which runs only in your browser. You can still read the guide below.</p></noscript>
+      </section>
+    </div>
+
+    <dialog id="review-dialog" aria-labelledby="review-title">
+      <div class="dialog-head"><h2 id="review-title">Review your guide</h2><button type="button" class="kf-btn kf-btn-ghost secondary" onclick="modal.close()">Close</button></div>
+      <p>Only the boxes you filled in are shown. Check that nothing private is included. The PDF is not protected by a password, so keep it somewhere safe.</p>
+      <div id="review"></div>
+      <div class="panel-foot"><button type="button" class="kf-btn kf-btn-primary" id="printBtn" onclick="output(false,true)">Print</button><button type="button" class="kf-btn kf-btn-ghost secondary" id="saveBtn" onclick="output(false)">Save as PDF ↓</button></div>
+    </dialog>
+
+    <section class="kf-section" aria-labelledby="guide-title"><div class="kf-wrap guide-stack">
+      <div class="kf-section-head"><p class="kf-eyebrow">Guide</p><h2 id="guide-title">Why write this down?</h2></div>
+      <div class="kf-card"><p>When someone dies or becomes seriously ill, their family often does not know which email accounts, photo storage, subscriptions or online services exist, or where the important papers are kept. This organizer helps you write that down in one place, without writing down any passwords, so the people you trust know where to start.</p></div>
+      <div class="guide-grid">
+        <div class="kf-card"><h2>How to use it</h2><ol><li>Go through the sections you need. You can skip any section, and most sections let you add more than one entry.</li><li>Write where things are and who can help. Do not write secrets.</li><li>Click <strong>Review and print</strong>, check the summary, then print it or save the PDF.</li><li>Keep it with your important papers and tell a trusted person where it is.</li><li>Prefer paper? Click <strong>Print a blank form</strong> and fill it in by hand.</li></ol></div>
+        <div class="kf-card"><h2>What not to write</h2><ul><li>Passwords, PINs, and phone or computer passcodes</li><li>Recovery codes, backup codes, and cryptocurrency seed phrases or private keys</li><li>Full bank account, credit card or Social Security numbers</li></ul><p>Write the name of the bank or company and where the paperwork is instead. Anyone who finds a list with secrets in it could use them.</p></div>
+      </div>
+      <div class="kf-card"><h2>Set up the companies' own legacy features</h2><p>Some large services let you choose, ahead of time, who can get access to or look after your account. These features work through the company itself, which is safer than sharing a password. Write down in the organizer which ones you have set up.</p>
+        <ul>
+          <li><strong>Apple:</strong> You can add a Legacy Contact in your Apple Account settings, and you can add more than one. After your death, a Legacy Contact uses the access key you create, along with a death certificate, to request access to certain account data. <a href="https://support.apple.com/en-us/102631" rel="noopener" target="_blank">Apple Support: How to add a Legacy Contact</a></li>
+          <li><strong>Google:</strong> Inactive Account Manager lets you choose people to be told, or to receive parts of your account data, if your Google Account is not used for a period you choose. Your contacts are only told after that period passes. <a href="https://support.google.com/accounts/answer/3036546?hl=en" rel="noopener" target="_blank">Google Account Help: About Inactive Account Manager</a></li>
+          <li><strong>Facebook:</strong> Facebook can turn the account of a person who has died into a memorialized account after a valid request. It does not give anyone the login details of another person's account. <a href="https://www.facebook.com/help/103897939701143" rel="noopener" target="_blank">Facebook Help: What happens to your account if you pass away</a></li>
+          <li><strong>Password managers:</strong> Many password managers offer an emergency access or emergency kit feature. Check your own password manager's help pages, and note which one you use and who your emergency contact is. Never write the master password.</li>
+        </ul>
+        <p class="source-note">Sources checked December 2026. Menus and rules can change, so follow each company's current instructions.</p>
+      </div>
+      <div class="guide-grid">
+        <div class="kf-card"><h2>Your privacy, and how to check it</h2><ul><li><strong>Nothing is uploaded:</strong> What you type stays in this browser tab. Closing or refreshing the page clears it.</li><li><strong>No ads or trackers:</strong> This page loads no ads, no analytics and no outside scripts.</li><li><strong>Blocked from sending:</strong> A security setting on this page stops it from connecting to any server after it loads.</li><li><strong>Check it yourself, or ask a tech-savvy relative:</strong> Open your browser's developer tools, select the Network tab, reload the page, then type in a few boxes. The page files load from kokoroflow.net, and no new requests appear while you type, print or save.</li></ul></div>
+        <div class="kf-card"><h2>Limits</h2><ul><li>This organizer is not a will and does not give anyone legal authority or account access.</li><li>In the U.S., access to a person's online accounts after death is largely set by state law. Many states have adopted the Revised Uniform Fiduciary Access to Digital Assets Act, which covers how executors and other fiduciaries can access online accounts. <a href="https://www.uniformlaws.org/acts/catalog/current/f" rel="noopener" target="_blank">Uniform Law Commission</a></li><li>The PDF stores your text as a picture, so the text cannot be searched or copied.</li><li>The PDF and the progress file are not protected by a password.</li><li>For legal questions, talk to an estate attorney in your state.</li></ul></div>
+      </div>
+      <div class="kf-section-head" style="margin:24px 0 0"><p class="kf-eyebrow">Common questions</p><h2>Frequently asked questions</h2></div>
+      <div class="kf-faq">
+        <details><summary>Is this organizer a will?</summary><p>No. It is a list that helps your family find things. It does not give anyone legal authority or account access. For legal questions, talk to an estate attorney in your state.</p></details>
+        <details><summary>Should I write my passwords in it?</summary><p>No. Leave out passwords, PINs, recovery codes, seed phrases, full account numbers and card details. Use the account provider's own legacy tools or a password manager's emergency access feature instead.</p></details>
+        <details><summary>Where are my entries stored?</summary><p>Only in this browser tab while it is open. The page does not upload or save entries. Print it, save the PDF, or save your progress to a file before you close or refresh the page.</p></details>
+        <details><summary>Is the PDF protected?</summary><p>No. The PDF and the progress file are not encrypted. Store them somewhere secure, such as with your estate documents, and tell a trusted person where they are.</p></details>
+        <details><summary>I prefer paper. Can I fill it in by hand?</summary><p>Yes. Use Print a blank form to get a Letter-size form with every section and empty lines to write on.</p></details>
+      </div>
+      <div class="kf-card" style="margin-top:8px"><h2>More KokoroFlow tools</h2><p>Related tools and guides for keeping your accounts safe.</p><div class="related-links"><a href="../password-generator.html">Password Generator</a><a href="../guide-passwords.html">Password Habits Guide</a><a href="../7tools.html">All Tools</a></div></div>
+    </div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>© 2026 KokoroFlow. All rights reserved.</div>
+      <div class="footer-links"><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../third-party-licenses.html">Open-source licenses</a><a href="../disclaimer.html">Disclaimer</a></div>
+    </div>
+  </footer>
+  <div id="paper"></div>
+<script>
+(function(){const t=document.getElementById('nav-toggle'),n=document.getElementById('primary-nav');if(!t||!n)return;t.addEventListener('click',()=>{const o=n.classList.toggle('is-open');t.setAttribute('aria-expanded',o?'true':'false')});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&n.classList.contains('is-open')){n.classList.remove('is-open');t.setAttribute('aria-expanded','false');t.focus()}})})();
+function setSize(xl){document.documentElement.classList.toggle('text-xl',xl);document.getElementById('size-large').setAttribute('aria-pressed',String(!xl));document.getElementById('size-xl').setAttribute('aria-pressed',String(xl));try{localStorage.setItem('kf-legacy-text-size',xl?'xl':'large')}catch(e){}}
+try{if(localStorage.getItem('kf-legacy-text-size')==='xl')setSize(true)}catch(e){}
+const sections=[
+ {name:'About you',hint:'Start with your name and a short note telling your family where to begin.',labels:['Your full name','Date you filled this in','Where should your family start?'],samples:['Example: Alex Morgan','Example: December 2026','Example: Look for the green folder in my desk.'],single:true},
+ {name:'Phones, computers & password manager',hint:'List your phone, tablet, computer and password manager. Write who can help unlock them. Never write the passcode or master password.',labels:['Device or app','Where it is kept','Who can help unlock it','Notes'],samples:['Example: iPhone','Example: Nightstand','Example: My son, Jordan','Example: Apple Legacy Contact is set up']},
+ {name:'Email accounts',hint:'List the email addresses you use and what each one is for.',labels:['Email company','Email address','What it is used for'],samples:['Example: Gmail','Example: alex@example.com','Example: Household bills']},
+ {name:'Social media',hint:'Give the user name or profile link so your family can find the right profile.',labels:['Website or app','User name or profile link','What you would like done'],samples:['Example: Facebook','Example: facebook.com/alex.example','Example: Memorialize it if possible']},
+ {name:'Subscriptions & automatic payments',hint:'List services that charge you every month or year, including free trials.',labels:['Service','Cost','How often','Next renewal date','Renews automatically?','Notes'],samples:['Example: Music service','Example: $10','Example: Monthly','Example: June 1','Example: Yes / No / Not sure','Example: Shared family plan']},
+ {name:'Photos & online storage',hint:'Tell your family where your photos, backups and shared folders are.',labels:['Service','Account email','What is stored there'],samples:['Example: iCloud','Example: alex@example.com','Example: Family photo albums']},
+ {name:'Banks & insurance',hint:'List the bank or company and where the paperwork is. Do not write account numbers.',labels:['Bank or company','Type of account or policy','Where the paperwork is'],samples:['Example: Local credit union','Example: Savings','Example: Blue binder in the closet']},
+ {name:'Important documents',hint:'Help someone find the original documents.',labels:['Document','Where it is kept','Notes'],samples:['Example: Will','Example: Home office','Example: My attorney has a copy']},
+ {name:'Belongings & keys',hint:'Include spare keys, keepsakes and items kept somewhere else.',labels:['Item','Where to find it','Notes'],samples:['Example: Photo albums','Example: Hall closet, top shelf','Example: Includes family letters']},
+ {name:'Websites & other digital assets',hint:'List websites, online shops or other digital assets. Never write private keys or seed phrases.',labels:['Asset','Company','Where the instructions are'],samples:['Example: Family website','Example: Domain company','Example: Office filing cabinet']},
+ {name:'People who can help',hint:'List people your family can call, and how to reach them.',labels:['Name','Who they are','Phone or email'],samples:['Example: Casey','Example: Family attorney','Example: casey@example.com'],shortLast:true},
+ {name:'Your wishes',hint:'Describe what you would like done. This does not replace a will or give anyone access.',labels:['Topic','What you would like'],samples:['Example: Family photos','Example: Give a copy to each of my children.']},
+ {name:'Message to family',hint:'Leave a personal note in your own words.',labels:['Your message'],samples:['Example: Dear family, …'],single:true}
+];
+const N=sections.length,LAST=N-1,DRAFT_ID='kokoroflow-digital-legacy';
+const $=s=>document.querySelector(s),modal=$('#review-dialog'),fresh=()=>sections.map(()=>[[]]),filled=r=>r.some(v=>v&&v.trim());
+let data=fresh(),index=0;
+function el(tag,parent,value=''){const n=document.createElement(tag);n.textContent=value;parent.append(n);return n}
+function msg(t){$('#status-msg').textContent=t}
+$('#progress').max=N;
+sections.forEach((s,i)=>{const b=el('button',$('#steps'));b.className='step';b.type='button';el('span',b).className='num';b.append(s.name);b.onclick=()=>go(i);el('option',$('#section-select')).value=i});
+function status(){
+ const n=data.filter(rows=>rows.some(filled)).length;
+ $('#count').textContent=n+' of '+N;$('#progress').value=n;
+ sections.forEach((s,i)=>{const done=data[i].some(filled);$('#steps').children[i].firstChild.textContent=done?'✓':String(i+1);$('#section-select').options[i].textContent=(i+1)+'. '+s.name+(done?' ✓':'')});
+}
+function go(i,focus=true){
+ index=i;const s=sections[i];
+ $('#section-select').value=i;[...$('#steps').children].forEach((b,j)=>{b.classList.toggle('active',i===j);b.setAttribute('aria-current',i===j?'step':'false')});
+ $('#step').textContent='Section '+(i+1)+' of '+N;$('#panel-title').textContent=s.name;$('#help').textContent=s.hint;
+ $('#fields').replaceChildren();$('#extra').replaceChildren();
+ data[i].forEach((row,k)=>{
+  if(data[i].length>1){const bar=el('div',$('#fields'));bar.className='entry-bar';el('span',bar,'Entry '+(k+1));const rm=el('button',bar,'Remove entry '+(k+1));rm.className='textlink';rm.type='button';rm.onclick=()=>{if(!filled(row)||confirm('Remove entry '+(k+1)+'? What you typed in it will be deleted.')){data[i].splice(k,1);go(i,false)}}}
+  const group=el('fieldset',$('#fields'));group.setAttribute('aria-label',s.name+', entry '+(k+1));
+  s.labels.forEach((label,j)=>{const l=el('label',group,label),long=j===s.labels.length-1&&!s.shortLast;
+   const a=el(long?'textarea':'input',l);if(!long)a.type='text';a.autocomplete='off';a.spellcheck=true;a.placeholder=s.samples[j]||'';a.value=row[j]||'';a.oninput=()=>{row[j]=a.value;status()}});
+ });
+ if(!s.single){const add=el('button',$('#extra'),'+ Add another entry');add.className='kf-btn kf-btn-ghost secondary';add.type='button';add.onclick=()=>{data[i].push([]);go(i,false);const f=$('#fields fieldset:last-of-type input, #fields fieldset:last-of-type textarea');if(f)f.focus()}}
+ $('#back').disabled=!i;$('#next').textContent=i===LAST?'Review and print →':'Next: '+sections[i+1].name+' →';status();
+ if(focus){$('#panel-title').focus({preventScroll:true});$('.tool').scrollIntoView({block:'start'})}
+}
+function resetAll(){if(confirm('Clear everything on this page? This cannot be undone. Save your progress to a file first if you need it.')){data=fresh();$('#review').replaceChildren();go(0);msg('Everything on this page was cleared.')}}
+function records(blank=false){return sections.flatMap((s,i)=>(blank?[[]]:data[i].filter(filled)).map((r,k)=>[s.name+(k?' ('+(k+1)+')':''),s.labels.flatMap((v,j)=>blank||(r[j]&&r[j].trim())?[[v,blank?'':r[j].trim()]]:[])]))}
+function preview(){const box=$('#review'),list=records();box.replaceChildren();for(const [title,rows] of list){el('h3',box,title);for(const [label,value] of rows){el('b',box,label);el('p',box,value)}}
+ if(!list.length)el('p',box,'Nothing has been filled in yet. Add some details, or use Print a blank form to fill one in by hand.');$('#saveBtn').disabled=$('#printBtn').disabled=!list.length;modal.showModal();modal.scrollTop=0}
+modal.addEventListener('close',()=>$('#review').replaceChildren());
+window.addEventListener('beforeunload',e=>{if(data.some(rows=>rows.some(filled))){e.preventDefault();e.returnValue=''}});
+function download(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
+function saveDraft(){
+ if(!data.some(rows=>rows.some(filled))){msg('There is nothing to save yet.');return}
+ const payload={app:DRAFT_ID,version:1,saved:new Date().toISOString().slice(0,10),sections:sections.map(s=>s.name),data:data.map(rows=>rows.filter(filled))};
+ download(new Blob([JSON.stringify(payload,null,1)],{type:'application/json'}),'My-Digital-Legacy-Progress.json');
+ msg('Your progress was saved to a file in your Downloads. It is not password-protected, so keep it somewhere safe.');
+}
+function openDraft(input){
+ const file=input.files&&input.files[0];input.value='';if(!file)return;
+ if(file.size>2000000){msg('That file is too large to be a progress file from this page.');return}
+ const reader=new FileReader();
+ reader.onload=()=>{try{
+  const d=JSON.parse(reader.result);
+  if(!d||d.app!==DRAFT_ID||!Array.isArray(d.data)||d.data.length!==N)throw 0;
+  const next=d.data.map((rows,i)=>{if(!Array.isArray(rows))throw 0;const clean=rows.filter(Array.isArray).map(r=>sections[i].labels.map((_,j)=>typeof r[j]==='string'?r[j].slice(0,5000):''));if(sections[i].single)clean.splice(1);return clean.length?clean:[[]]});
+  if(data.some(rows=>rows.some(filled))&&!confirm('Replace what is on this page with the saved file?'))return;
+  data=next;go(0);msg('Your saved progress was opened.');
+ }catch(e){msg('This file is not a progress file from this organizer.')}};
+ reader.onerror=()=>msg('The file could not be read.');
+ reader.readAsText(file);
+}
+function pages(blank){
+ const c=document.createElement('canvas');c.width=1224;c.height=1584;
+ const ctx=c.getContext('2d'),out=[];let y=0;ctx.scale(2,2);
+ function draw(s,x,yy,size=13,color='#1d1b3a',family='Arial'){ctx.fillStyle=color;ctx.font=size+'px '+family;ctx.fillText(s,x,yy)}
+ function rule(yy){ctx.fillStyle='#bfb9e0';ctx.fillRect(48,yy,516,1)}
+ function page(){if(y)out.push(c.toDataURL('image/jpeg',.94));ctx.fillStyle='#fff';ctx.fillRect(0,0,612,792);draw('KokoroFlow   /   My Digital Legacy',48,46,18);draw(blank?'BLANK FORM':'PRIVATE',blank?466:490,46,12);rule(60);rule(738);draw('Keep secure  •  Review every six months  •  Not a will or access authorization',48,758,11,'#4a4866');draw(String(out.length+1),548,758,12,'#4a4866');y=92}
+ page();draw('Never include passwords, PINs, recovery codes, seed phrases,',48,y,13);y+=18;draw('full account numbers or card numbers.',48,y,13);y+=34;
+ for(const [name,rows] of records(blank)){
+  if(y>630)page();draw(name,48,y,21,'#3b33a8','Georgia');y+=28;
+  for(const [label,value] of rows){
+   if(y>(blank?640:690)){page();draw(name+' (continued)',48,y,16);y+=26}
+   draw(label,48,y,12,'#4a4866');y+=21;
+   if(blank){rule(y+4);y+=30;rule(y+4);y+=32;continue}
+   const line=t=>{if(y>718){page();draw(name+' / '+label+' (continued)',48,y,13);y+=24}draw(t,48,y,15);y+=21};
+   ctx.font='15px Arial';
+   for(const para of value.split(/\r?\n/)){let buf='';for(const word of para.split(/(\s+)/u)){
+    if(ctx.measureText(buf+word).width>510&&buf){line(buf);buf=''}
+    for(const ch of word){if(ctx.measureText(buf+ch).width>510){line(buf);buf=''}buf+=ch}}
+    line(buf)}
+   y+=10}
+  y+=16}
+ out.push(c.toDataURL('image/jpeg',.94));return out}
+function pdf(images){
+ const parts=[],offsets=[0];let pos=0;
+ const put=s=>{parts.push(s);pos+=s.length};
+ const obj=(n,s)=>{offsets[n]=pos;put(n+' 0 obj\n'+s)};
+ put('%PDF-1.4\n');obj(1,'<< /Type /Catalog /Pages 2 0 R >>\nendobj\n');
+ obj(2,'<< /Type /Pages /Count '+images.length+' /Kids ['+images.map((_,i)=>(3+i*3)+' 0 R').join(' ')+'] >>\nendobj\n');
+ images.forEach((src,i)=>{const n=3+i*3,bytes=Uint8Array.from(atob(src.split(',')[1]),v=>v.charCodeAt(0)),ops='q 612 0 0 792 0 0 cm /Im Do Q\n';
+  obj(n,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /XObject << /Im '+(n+1)+' 0 R >> >> /Contents '+(n+2)+' 0 R >>\nendobj\n');
+  obj(n+1,'<< /Type /XObject /Subtype /Image /Width 1224 /Height 1584 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+bytes.length+' >>\nstream\n');put(bytes);put('\nendstream\nendobj\n');
+  obj(n+2,'<< /Length '+ops.length+' >>\nstream\n'+ops+'endstream\nendobj\n')});
+ const start=pos;put('xref\n0 '+offsets.length+'\n0000000000 65535 f \n');offsets.slice(1).forEach(n=>put(String(n).padStart(10,'0')+' 00000 n \n'));put('trailer\n<< /Size '+offsets.length+' /Root 1 0 R >>\nstartxref\n'+start+'\n%%EOF');
+ return new Blob(parts,{type:'application/pdf'})}
+function output(blank,print=false){
+ const imgs=pages(blank);
+ if(print){if(modal.open)modal.close();const box=$('#paper');box.replaceChildren();Promise.all(imgs.map(src=>{const img=el('img',box);img.alt='';img.src=src;return img.decode()})).then(()=>window.print());return}
+ download(pdf(imgs),'My-Digital-Legacy.pdf');msg('The PDF was saved to your Downloads. It is not password-protected, so keep it somewhere safe.');
+}
+window.addEventListener('beforeprint',()=>{const box=$('#paper');if(!box.children.length)pages(!records().length).forEach(src=>{const img=el('img',box);img.alt='';img.src=src})});
+window.addEventListener('afterprint',()=>$('#paper').replaceChildren());
+go(0,false);
+</script>
+</body></html>
