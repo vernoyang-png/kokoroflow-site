@@ -44,6 +44,7 @@ File tools (PDF, images, bookmarks, folders) process files locally on the device
 - [JSON Formatter & Merger](https://www.kokoroflow.net/Tools/json-formatter-merger.html): Free JSON formatter, validator and minifier with deep merge of two objects. No upload, no account – private, runs entirely in your browser.
 - [Sudoku Generator & Printable PDF Maker](https://www.kokoroflow.net/sudoku-generator.html): Free sudoku generator: printable puzzles with exactly one solution, easy to hard or mixed, large print, answer keys, PDF in Letter, 6×9 or A4. No upload, no account – private, browser-only.
 - [Pickleball Round Robin Generator](https://www.kokoroflow.net/Tools/pickleball-round-robin.html): Free pickleball round robin generator: rotating-partner doubles, fixed teams or singles for any number of players and courts, with even sit-outs, score entry and standings. No upload, no account – private, in your browser.
+- [My Digital Legacy Organizer](https://www.kokoroflow.net/Tools/digital-legacy-organizer.html): Free organizer for listing accounts, devices, subscriptions and documents so family can find what matters. Large, easy-to-read form; print it, save a Letter-size PDF, or print a blank form. No upload, no account – entries stay in your browser.
 
 ## 中文工具（繁體中文）
 

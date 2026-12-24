@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PC First Aid: What to Do First When Your Computer Has a Problem</title><meta name="description" content="Answer three quick questions and get a calm, safety-first next step for a PC that won't start, runs slow, makes noise or shows a scam warning. Free, no login."><link rel="canonical" href="https://www.kokoroflow.net/pc-first-aid.html"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png"><link rel="stylesheet" href="guide.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><meta name="google-adsense-account" content="ca-pub-7127191372584167">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PC First Aid: What to Do First When Your Computer Has a Problem</title><meta name="description" content="Answer three quick questions and get a calm, safety-first next step for a PC that won't start, runs slow, makes noise or shows a scam warning. Free, no login."><link rel="canonical" href="https://www.kokoroflow.net/pc-first-aid.html"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png"><link rel="stylesheet" href="guide.css"><meta name="google-adsense-account" content="ca-pub-7127191372584167">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7127191372584167" crossorigin="anonymous"></script>
 <style id="kf-deep-style">
 .kf-deep{max-width:880px;margin:48px auto 24px;padding:28px 24px;background:var(--surface,#fffdf8);border:1px solid var(--line,#ddd4c6);border-radius:16px;color:var(--text,#202124);line-height:1.7;box-sizing:border-box}
@@ -60,7 +60,20 @@
 </style>
 <link rel="stylesheet" href="aurora.css">
 </head>
-<body><header class="site-header"><nav class="nav" aria-label="Main navigation"><a class="brand" href="index.html"><img src="kokoroflow-icon-512.png" alt=""><span>KokoroFlow</span></a><div class="nav-links"><a href="index.html">Home</a><a href="7tools.html">Tools</a><a href="guides.html">Guides</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="lang-link" href="index-zh.html" lang="zh-Hant">中文</a></div></nav></header>
+<body><header class="site-header kf-site-header">
+    <nav class="nav kf-nav" aria-label="Main navigation">
+      <a class="brand" href="https://www.kokoroflow.net/"><img class="brand-logo" src="kokoroflow-logo-header.png" alt="KokoroFlow" width="156" height="44"></a>
+      <button type="button" class="nav-toggle kf-nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+      <div class="nav-links" id="primary-nav">
+        <a href="https://www.kokoroflow.net/7tools.html">Tools</a>
+        <a href="https://www.kokoroflow.net/Evaluation/index.html">Guides</a>
+        <a href="https://www.kokoroflow.net/about.html">About</a>
+        <a href="https://www.kokoroflow.net/contact.html">Contact</a>
+        <a href="https://www.kokoroflow.net/privacy.html">Privacy</a>
+        <a class="lang-link" href="https://www.kokoroflow.net/index-zh.html" lang="zh-Hant">中文</a>
+      </div>
+    </nav>
+  </header>
 <main><article class="kf-guide" lang="en"><button type="button" id="kfLang" class="kf-lang" lang="zh-Hant">中文</button><p class="kf-eyebrow" data-i18n="eyebrow">PC FIRST AID</p><h1 data-i18n="title">Your computer has a problem. What should you do first?</h1><p class="lead" data-i18n="intro">Answer three short questions.</p>
 <ul class="kf-trust"><li data-i18n="trust1">No login</li><li data-i18n="trust2">Answers stay in your browser</li><li data-i18n="trust3">About 1 minute</li></ul>
 <section class="kf-tool" id="kfTool" aria-labelledby="kfQ1">
@@ -250,4 +263,5 @@ $("#kfCopy").addEventListener("click", async () => {
 });
 applyLanguage();
 </script>
-</main><footer class="site-footer"><div class="footer-inner"><div><strong>KokoroFlow</strong></div><div class="footer-links"><a href="guides.html">All guides</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></div></div></footer></body></html>
+</main><footer class="site-footer"><div class="footer-inner"><div><strong>KokoroFlow</strong></div><div class="footer-links"><a href="guides.html">All guides</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></div></div></footer><script>(function(){var t=document.getElementById('nav-toggle'),n=document.getElementById('primary-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('is-open');t.setAttribute('aria-expanded',o?'true':'false')});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('is-open')){n.classList.remove('is-open');t.setAttribute('aria-expanded','false');t.focus()}})})();</script>
+</body></html>

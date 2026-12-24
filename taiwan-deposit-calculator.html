@@ -25,12 +25,16 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="nav" aria-label="主要導覽">
-      <a href="https://www.kokoroflow.net/"><img class="brand-logo" src="kokoroflow-logo-header.png" alt="KokoroFlow"></a>
-      <div class="nav-links">
-        <a href="https://www.kokoroflow.net/free-tools-zh.html">首頁</a>
-        <a href="https://www.kokoroflow.net/free-tools-zh.html">工具箱</a>
+  <header class="site-header kf-site-header">
+    <nav class="nav kf-nav" aria-label="主要導覽">
+      <a class="brand" href="https://www.kokoroflow.net/index-zh.html"><img class="brand-logo" src="kokoroflow-logo-header.png" alt="KokoroFlow" width="156" height="44"></a>
+      <button type="button" class="nav-toggle kf-nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="開關選單"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>選單</span></button>
+      <div class="nav-links" id="primary-nav">
+        <a href="https://www.kokoroflow.net/index-zh.html">首頁</a>
+        <a href="https://www.kokoroflow.net/free-tools-zh.html">工具</a>
+        <a href="https://www.kokoroflow.net/guides.html">指南</a>
+        <a href="https://www.kokoroflow.net/about-zh.html">關於</a>
+        <a href="https://www.kokoroflow.net/contact-zh.html">聯絡</a>
         <a class="lang-link" href="https://www.kokoroflow.net/7tools.html" lang="en">English</a>
       </div>
     </nav>
@@ -137,4 +141,5 @@
     }
     calc();
   </script>
+<script>(function(){var t=document.getElementById('nav-toggle'),n=document.getElementById('primary-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('is-open');t.setAttribute('aria-expanded',o?'true':'false')});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('is-open')){n.classList.remove('is-open');t.setAttribute('aria-expanded','false');t.focus()}})})();</script>
 </body></html>

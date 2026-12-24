@@ -375,3 +375,52 @@ details {
     display: none;
   }
 }
+
+/* ==========================================================================
+   Site-wide typography, header and footer (2026-12-24)
+   Same look as the homepage on every page. Lexend (headings) and Inter (body)
+   are self-hosted (SIL OFL 1.1, fonts/*/OFL.txt), so no request goes to Google Fonts.
+   ========================================================================== */
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/inter/inter-latin-wght-normal.woff2") format("woff2")}
+@font-face{font-family:"Lexend";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/lexend/lexend-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Lexend";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/lexend/lexend-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Lexend";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/lexend/lexend-latin-700-normal.woff2") format("woff2")}
+:root{
+  --kf-head:"Lexend",Inter,system-ui,-apple-system,"Segoe UI","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;
+  --kf-body:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;
+}
+html body{font-family:var(--kf-body)}
+html body :is(h1,h2,h3,h4,.kf-quick-title,.kf-faq summary){font-family:var(--kf-head)!important;letter-spacing:-.01em}
+html body h1{font-weight:700!important}
+html body :is(h2,h3,h4){font-weight:600!important}
+
+/* Header: one structure on every page (see .kf-site-header markup on index.html) */
+html body .kf-site-header{position:sticky;top:0;z-index:30;border-bottom:1px solid var(--au-line);background:rgba(255,255,255,.62)!important;-webkit-backdrop-filter:blur(15px) saturate(120%);backdrop-filter:blur(15px) saturate(120%);box-shadow:0 1px 0 var(--au-line)}
+html body .kf-site-header .kf-nav{max-width:1120px!important;margin:0 auto!important;padding:12px 24px!important;min-height:0;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:16px 20px!important;flex-wrap:wrap!important}
+html body .kf-site-header .brand{display:inline-flex;align-items:center;text-decoration:none;padding:0!important;margin:0!important;background:none!important}
+html body .kf-site-header .brand-logo{width:auto!important;height:42px!important;max-width:184px!important;display:block;object-fit:contain;border-radius:0!important}
+html body .kf-site-header .nav-links{display:flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end;margin:0;padding:0;background:none;border:0;box-shadow:none}
+html body .kf-site-header .nav-links a{min-height:44px!important;display:inline-flex!important;align-items:center;padding:8px 14px!important;border-radius:999px!important;text-decoration:none;font-family:var(--kf-body);font-size:15px!important;font-weight:500!important;color:var(--au-muted);white-space:nowrap;margin:0!important}
+html body .kf-site-header .nav-links a.lang-link{font-weight:600!important;color:var(--au-violet-deep);background:rgba(239,237,255,.92);border:1px solid rgba(79,70,200,.24)}
+html body .kf-site-header .kf-nav-toggle{display:none;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;padding:8px 12px;border-radius:999px;border:1px solid var(--au-line)!important;background:rgba(255,255,255,.86)!important;color:var(--au-ink)!important;box-shadow:none!important;font:inherit;font-size:14px;font-weight:600;cursor:pointer;transform:none!important;margin:0!important;width:auto!important}
+html body .kf-site-header .kf-nav-toggle:hover{background:#fff!important;border-color:var(--au-violet)!important}
+html body .kf-subnav{border-bottom:1px solid var(--au-line);background:rgba(255,255,255,.45)}
+html body .kf-subnav-inner{max-width:1120px;margin:0 auto;padding:8px 24px;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+html body .kf-subnav-inner a{min-height:40px;display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;border:1px solid var(--au-line);background:rgba(255,255,255,.8);color:var(--au-muted);font-size:14px;font-weight:600;text-decoration:none}
+html body .kf-subnav-inner a:hover{color:var(--au-violet-deep);border-color:#c9c2ff}
+@media (max-width:760px){
+  html body .kf-site-header .kf-nav{padding:10px 16px!important}
+  html body .kf-site-header .kf-nav-toggle{display:inline-flex}
+  html body .kf-site-header .nav-links{display:none;width:100%;flex-direction:column;align-items:stretch;gap:4px;padding:10px;margin-top:6px;border-radius:14px;border:1px solid var(--au-line);background:rgba(255,255,255,.95);box-shadow:var(--au-shadow)}
+  html body .kf-site-header .nav-links.is-open{display:flex}
+  html body .kf-site-header .nav-links a{justify-content:flex-start;width:100%}
+  html body .kf-subnav-inner{padding:8px 16px}
+}
+@media print{html body .kf-site-header,html body .kf-subnav{display:none!important}}
+
+/* Footer: same width, spacing and type on every page (content stays page-specific) */
+html body :is(.site-footer,body>footer){font-family:var(--kf-body);margin-top:48px}
+html body :is(.site-footer,body>footer) :is(.footer-inner,.footer,.foot){max-width:1120px!important;margin:0 auto!important;padding:30px 24px!important;display:flex!important;justify-content:space-between;align-items:flex-start;gap:12px 20px!important;flex-wrap:wrap!important;color:var(--au-muted);font-size:14px!important;line-height:1.7}
+html body :is(.site-footer,body>footer) a{color:var(--au-muted);text-decoration:none}
+html body :is(.site-footer,body>footer) a:hover{color:var(--au-ink);text-decoration:underline;text-underline-offset:3px}
+@media (max-width:760px){html body :is(.site-footer,body>footer) :is(.footer-inner,.footer,.foot){padding:28px 16px!important}}

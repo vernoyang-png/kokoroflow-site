@@ -143,6 +143,8 @@
 ## 11. 網站外觀（2026-12-15 決定）
 
 - 維持網站目前的外觀（淺色極光 aurora.css 風格），不做整站改版。
+- 2026-12-24 站主同意全站統一：標題字體 Lexend、內文 Inter，都自架在 fonts/（SIL OFL 1.1），由 aurora.css 的 @font-face 載入；不得再連 Google Fonts。
+- 全站頁首統一用 index.html 的 .kf-site-header 結構：英文頁 Tools／Guides／About／Contact／Privacy／中文；中文頁 首頁／工具／指南／關於／聯絡／English。頁面專屬的相關連結放在頁首下方的 .kf-subnav。新頁面照這個結構做。
 - 修改或新增頁面時，沿用現有頁面的版型、配色與 CSS，不要自行換新配色、新字體或新導覽列。
 - 任何會改變外觀的建議，必須先說明並取得站主同意，才能動手。
 

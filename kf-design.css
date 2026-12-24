@@ -10,7 +10,7 @@
   - Interactive elements: min 44px tall, visible focus ring (--kf-focus), hover changes color/border/shadow only (no movement).
   - Icons are SVG, never emoji.
 */
-@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&display=swap");
+/* Lexend and Inter are self-hosted: see the @font-face rules in aurora.css (fonts/). */
 
 :root {
   --kf-paper: #fbfaf4;

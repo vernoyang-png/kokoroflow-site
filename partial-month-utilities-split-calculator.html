@@ -22,7 +22,9 @@
     .breakdown tfoot td{font-weight:800;border-bottom:0;border-top:2px solid var(--line-strong,var(--line))}
     .warn{margin-top:12px;padding:11px 14px;border-radius:8px;background:#fff4d8;color:#7a5a00;font-size:13px}
     @media(max-width:620px){.person-row{grid-template-columns:1fr 1fr}.person-row .rm{grid-column:1/-1}}
-  </style>
+  
+@media(max-width:820px){.layout{grid-template-columns:minmax(0,1fr)!important}.layout>*{min-width:0}}
+</style>
 <!-- GEO structured data -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Partial-Month Utilities Split Calculator – KokoroFlow", "url": "https://www.kokoroflow.net/partial-month-utilities-split-calculator.html", "inLanguage": "en", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free utility bill splitter for move-ins and move-outs: share a bill by days lived, with fixed service fees split separately. No upload, no account, private, in your browser.", "featureList": ["Split by days lived in the billing period", "Fixed service charge split evenly", "Unlimited people via \"Add person\"", "Runs locally"], "publisher": {"@type": "Organization", "@id": "https://www.kokoroflow.net/#organization", "name": "KokoroFlow", "url": "https://www.kokoroflow.net/"}, "dateModified": "2026-10-06"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Should the move-in day count as a full day?", "acceptedAnswer": {"@type": "Answer", "text": "Pick a convention and apply it to everyone. Counting the move-in day and not the move-out day (or the reverse) is simple and avoids double-counting the changeover day when one person replaces another."}}, {"@type": "Question", "name": "Why separate the fixed charge instead of splitting everything by days?", "acceptedAnswer": {"@type": "Answer", "text": "Because the standing charge is paid for the connection existing, not for anything being used. If you prorate it by days, a housemate who was away for three weeks pays almost nothing toward keeping the account open — which most people find unfair. If you disagree, set the fixed field to 0 and everything splits by days."}}, {"@type": "Question", "name": "What if the bill period doesn't match the calendar month?", "acceptedAnswer": {"@type": "Answer", "text": "That's exactly what the \"days in billing period\" field is for. Use the dates printed on the bill, not the month, and count each person's days within that window."}}, {"@type": "Question", "name": "Someone used far more than everyone else. Can I adjust for that?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly — this splits by time, not by consumption. The practical workaround is to agree a flat surcharge for the heavy user and enter the remainder here, or to give them more \"days\" as a rough weighting. Both are negotiations rather than calculations."}}, {"@type": "Question", "name": "Can I use this for internet, water, or gas as well?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Any bill with a usage component and an optional standing charge works the same way. For internet, where nearly the whole bill is fixed, you may find putting the entire amount in the fixed field and splitting evenly is closer to fair."}}]}</script>
@@ -32,12 +34,16 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="nav" aria-label="Main navigation">
-      <a href="https://www.kokoroflow.net/"><img class="brand-logo" src="kokoroflow-logo-header.png" alt="KokoroFlow"></a>
-      <div class="nav-links">
-        <a href="https://www.kokoroflow.net/">Home</a>
-        <a href="https://www.kokoroflow.net/7tools.html">All Tools</a>
+  <header class="site-header kf-site-header">
+    <nav class="nav kf-nav" aria-label="Main navigation">
+      <a class="brand" href="https://www.kokoroflow.net/"><img class="brand-logo" src="kokoroflow-logo-header.png" alt="KokoroFlow" width="156" height="44"></a>
+      <button type="button" class="nav-toggle kf-nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+      <div class="nav-links" id="primary-nav">
+        <a href="https://www.kokoroflow.net/7tools.html">Tools</a>
+        <a href="https://www.kokoroflow.net/Evaluation/index.html">Guides</a>
+        <a href="https://www.kokoroflow.net/about.html">About</a>
+        <a href="https://www.kokoroflow.net/contact.html">Contact</a>
+        <a href="https://www.kokoroflow.net/privacy.html">Privacy</a>
         <a class="lang-link" href="https://www.kokoroflow.net/free-tools-zh.html" lang="zh-Hant">中文</a>
       </div>
     </nav>
@@ -211,4 +217,5 @@ Fixed share = Fixed ÷ number of people<br><br>
     addPerson('Sam', 30);
     addPerson('Jordan', 12);
   </script>
+<script>(function(){var t=document.getElementById('nav-toggle'),n=document.getElementById('primary-nav');if(!t||!n)return;t.addEventListener('click',function(){var o=n.classList.toggle('is-open');t.setAttribute('aria-expanded',o?'true':'false')});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('is-open')){n.classList.remove('is-open');t.setAttribute('aria-expanded','false');t.focus()}})})();</script>
 </body></html>
